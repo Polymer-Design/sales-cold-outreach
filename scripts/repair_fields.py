@@ -22,6 +22,7 @@ Usage (CI, needs APOLLO_API_KEY):
 
 import argparse
 import json
+from datetime import datetime, timedelta, timezone
 import re
 import sys
 from pathlib import Path
@@ -111,7 +112,14 @@ def main() -> None:
                 report["bad_draft"].append({**who, "draft": f.name, "why": str(ex)})
                 continue
             (s1, b1), (s2, b2), (s3, b3) = e[1], e[2], e[3]
-            if was_broken and (st.get("current_step_position") or 1) >= 2:
+            # The REST API doesn't always return current_step_position. Step 1 sends the day
+            # a contact is added, so anyone added over a day ago has had email 1.
+            step = st.get("current_step_position")
+            if step is None and st.get("added_at"):
+                added = datetime.fromisoformat(st["added_at"].replace("Z", "+00:00"))
+                step = 2 if datetime.now(timezone.utc) - added > timedelta(days=1) else 1
+            who["step"], who["was_broken"] = step, was_broken
+            if was_broken and (step or 1) >= 2:
                 new = {"cold_email_1_subject": s1, "cold_email_1_body": b1,
                        "cold_email_2_subject": s1, "cold_email_2_body": b1,
                        "cold_email_3_subject": s2, "cold_email_3_body": b2}
