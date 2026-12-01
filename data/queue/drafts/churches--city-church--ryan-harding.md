@@ -7,7 +7,7 @@ apollo_contact_id: 55d6f0e9f3e5bb769400165a
 score_total: 88
 tier: hot
 research_arm: light
-status: ready
+status: hot_approved
 drafted_at: 2026-11-30
 ---
 
