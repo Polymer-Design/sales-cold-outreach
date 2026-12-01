@@ -7,7 +7,8 @@
       "org": "AgentMail (YC S25)",
       "icp": "startups",
       "status": "active",
-      "step": null,
+      "step": 1,
+      "was_broken": false,
       "draft": "startups--agentmail-yc-s25--adi-singh.md"
     },
     {
@@ -16,7 +17,8 @@
       "org": "The Bioforge",
       "icp": "startups",
       "status": "active",
-      "step": null,
+      "step": 1,
+      "was_broken": false,
       "draft": "startups--the-bioforge--dharini-govindarajan.md"
     },
     {
@@ -25,7 +27,8 @@
       "org": "Talent Hackers",
       "icp": "startups",
       "status": "active",
-      "step": null,
+      "step": 1,
+      "was_broken": false,
       "draft": "startups--talent-hackers--kyle-boyd.md"
     },
     {
@@ -34,7 +37,8 @@
       "org": "NovoDia",
       "icp": "startups",
       "status": "active",
-      "step": null,
+      "step": 1,
+      "was_broken": false,
       "draft": "startups--novodia--yair-shapira.md"
     },
     {
@@ -43,7 +47,8 @@
       "org": "Na\u00efve",
       "icp": "startups",
       "status": "active",
-      "step": null,
+      "step": 1,
+      "was_broken": false,
       "draft": "startups--naive--sean-dorje.md"
     },
     {
@@ -52,7 +57,8 @@
       "org": "Blaze (YC S24)",
       "icp": "startups",
       "status": "active",
-      "step": null,
+      "step": 1,
+      "was_broken": false,
       "draft": "startups--blaze-yc-s24--luc-succes.md"
     },
     {
@@ -61,7 +67,8 @@
       "org": "42U",
       "icp": "startups",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "startups--42u--stephen-bienko.md"
     },
     {
@@ -70,7 +77,8 @@
       "org": "Park Thrive",
       "icp": "startups",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "startups--park-thrive--matthew-kingsbury.md"
     },
     {
@@ -79,7 +87,8 @@
       "org": "Family-Centered Services",
       "icp": "startups",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "startups--family-centered-services--jenny-finley.md"
     },
     {
@@ -88,7 +97,8 @@
       "org": "Zyner",
       "icp": "startups",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "startups--zyner--thimasha-pathirana.md"
     },
     {
@@ -97,7 +107,8 @@
       "org": "Monet - Credito para todos (YC S21)",
       "icp": "startups",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "startups--monet-credito-para-todos-yc-s21--leonardo-devincenzi.md"
     },
     {
@@ -106,7 +117,8 @@
       "org": "Anovia Health",
       "icp": "startups",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "startups--anovia-health--steven-scrivner.md"
     },
     {
@@ -115,7 +127,8 @@
       "org": "CrowdVolt",
       "icp": "startups",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "startups--crowdvolt--josh-karol.md"
     },
     {
@@ -124,7 +137,8 @@
       "org": "Sunate",
       "icp": "startups",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "startups--sunate--gabriel-espindola.md"
     },
     {
@@ -133,7 +147,8 @@
       "org": "Kara (YC S26)",
       "icp": "startups",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "startups--kara-yc-s26--aarin-jhaveri.md"
     },
     {
@@ -142,7 +157,8 @@
       "org": "Praxis (YC S26)",
       "icp": "startups",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "startups--praxis-yc-s26--rohan-seelamsetty.md"
     },
     {
@@ -151,7 +167,8 @@
       "org": "Pirros",
       "icp": "startups",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "startups--pirros--peter-johann.md"
     },
     {
@@ -160,7 +177,8 @@
       "org": "AICE (YC P26)",
       "icp": "startups",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "startups--aice-yc-p26--gregoire-chomette.md"
     },
     {
@@ -169,7 +187,8 @@
       "org": "Navi Medical Technologies",
       "icp": "startups",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "startups--navi-medical-technologies--shing-sheung.md"
     },
     {
@@ -178,7 +197,8 @@
       "org": "Pocket (YC W26)",
       "icp": "startups",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "startups--pocket-yc-w26--akshay-narisetti.md"
     },
     {
@@ -187,7 +207,8 @@
       "org": "Miravoice",
       "icp": "startups",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "startups--miravoice--shreyas-tirumala.md"
     },
     {
@@ -196,7 +217,8 @@
       "org": "Ascen",
       "icp": "startups",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "startups--ascen--francis-larson.md"
     },
     {
@@ -205,7 +227,8 @@
       "org": "Manicule (YC P26)",
       "icp": "startups",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "startups--manicule-yc-p26--shreyans-jain.md"
     },
     {
@@ -214,7 +237,8 @@
       "org": "Juniper Biosciences",
       "icp": "startups",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "startups--juniper-biosciences--indranil-nandi.md"
     },
     {
@@ -223,7 +247,8 @@
       "org": "DeviceNexus",
       "icp": "startups",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "startups--devicenexus--leonard-leung.md"
     },
     {
@@ -232,7 +257,8 @@
       "org": "Moss (YC F25)",
       "icp": "startups",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "startups--moss-yc-f25--sri-malireddi.md"
     },
     {
@@ -241,7 +267,8 @@
       "org": "CatchBack (YC W26)",
       "icp": "startups",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "startups--catchback-yc-w26--joseph-zhang.md"
     },
     {
@@ -250,7 +277,8 @@
       "org": "Zaplar (YC S26)",
       "icp": "startups",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "startups--zaplar-yc-s26--douglas-solberg.md"
     },
     {
@@ -259,7 +287,8 @@
       "org": "Sedaro",
       "icp": "startups",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "startups--sedaro--daniel-martin.md"
     },
     {
@@ -268,7 +297,8 @@
       "org": "Mecha Health (YC W25)",
       "icp": "startups",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "startups--mecha-health-yc-w25--ayodeji-ijishakin.md"
     },
     {
@@ -277,7 +307,8 @@
       "org": "GENERATIONS CHRISTIAN CHURCH AT TRINITY, INC",
       "icp": "churches",
       "status": "active",
-      "step": null,
+      "step": 1,
+      "was_broken": false,
       "draft": "churches--generations-christian-church-at-trinity-inc--mallory-scott.md"
     },
     {
@@ -286,7 +317,8 @@
       "org": "River Hills Christian Church",
       "icp": "churches",
       "status": "active",
-      "step": null,
+      "step": 1,
+      "was_broken": false,
       "draft": "churches--river-hills-christian-church--teresa-metzger.md"
     },
     {
@@ -295,7 +327,8 @@
       "org": "Oaks Church",
       "icp": "churches",
       "status": "active",
-      "step": null,
+      "step": 1,
+      "was_broken": false,
       "draft": "churches--oaks-church--pedro-enriquez.md"
     },
     {
@@ -304,7 +337,8 @@
       "org": "Waters Edge Church",
       "icp": "churches",
       "status": "active",
-      "step": null,
+      "step": 1,
+      "was_broken": false,
       "draft": "churches--waters-edge-church--teanna-devnew.md"
     },
     {
@@ -313,7 +347,8 @@
       "org": "Tates Creek Christian Church",
       "icp": "churches",
       "status": "active",
-      "step": null,
+      "step": 1,
+      "was_broken": false,
       "draft": "churches--tates-creek-christian-church--lauren-campbell.md"
     },
     {
@@ -322,7 +357,8 @@
       "org": "Suncoast Community Church",
       "icp": "churches",
       "status": "active",
-      "step": null,
+      "step": 1,
+      "was_broken": false,
       "draft": "churches--suncoast-community-church--caleb-ralsten.md"
     },
     {
@@ -331,7 +367,8 @@
       "org": "Horizon Christian Fellowship",
       "icp": "churches",
       "status": "active",
-      "step": null,
+      "step": 1,
+      "was_broken": false,
       "draft": "churches--horizon-christian-fellowship--matthew-botsford.md"
     },
     {
@@ -340,7 +377,8 @@
       "org": "Fourth Presbyterian Church",
       "icp": "churches",
       "status": "active",
-      "step": null,
+      "step": 1,
+      "was_broken": false,
       "draft": "churches--fourth-presbyterian-church--andrea-denney.md"
     },
     {
@@ -349,7 +387,8 @@
       "org": "Every Nation Church, NYC",
       "icp": "churches",
       "status": "active",
-      "step": null,
+      "step": 1,
+      "was_broken": false,
       "draft": "churches--every-nation-church-nyc--kazutomo-iinuma.md"
     },
     {
@@ -358,7 +397,8 @@
       "org": "Piedmont Church",
       "icp": "churches",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "churches--piedmont-church--nathanael-martin.md"
     },
     {
@@ -367,7 +407,8 @@
       "org": "Christ's Church",
       "icp": "churches",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "churches--christ-s-church--natalie-davis.md"
     },
     {
@@ -376,7 +417,8 @@
       "org": "First Baptist Church Tuscaloosa",
       "icp": "churches",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "churches--first-baptist-church-tuscaloosa--kristopher-sullivan.md"
     },
     {
@@ -385,7 +427,8 @@
       "org": "Harris Creek Baptist Church",
       "icp": "churches",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "churches--harris-creek-baptist-church--nolan-bosher.md"
     },
     {
@@ -394,7 +437,8 @@
       "org": "Highlands Community Church",
       "icp": "churches",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "churches--highlands-community-church--ben-menenberg.md"
     },
     {
@@ -403,7 +447,8 @@
       "org": "Life Church",
       "icp": "churches",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "churches--life-church--caroline-mendl.md"
     },
     {
@@ -412,7 +457,8 @@
       "org": "Victory Church | Boca Raton",
       "icp": "churches",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "churches--victory-church-boca-raton--elisha-parris.md"
     },
     {
@@ -421,7 +467,8 @@
       "org": "2819 Church",
       "icp": "churches",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "churches--2819-church--jakari-ward.md"
     },
     {
@@ -430,7 +477,8 @@
       "org": "The Paradox Church",
       "icp": "churches",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "churches--the-paradox-church--selah-peterson.md"
     },
     {
@@ -439,7 +487,8 @@
       "org": "Vintage Church LA",
       "icp": "churches",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "churches--vintage-church-la--hally-blackwell.md"
     },
     {
@@ -448,7 +497,8 @@
       "org": "Harvest Bible Chapel",
       "icp": "churches",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "churches--harvest-bible-chapel--sherri-smith.md"
     },
     {
@@ -457,7 +507,8 @@
       "org": "Bethany Church",
       "icp": "churches",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "churches--bethany-church--travis-wysocki.md"
     },
     {
@@ -466,7 +517,8 @@
       "org": "Relevant Church",
       "icp": "churches",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "churches--relevant-church--lauren-lynch.md"
     },
     {
@@ -475,7 +527,8 @@
       "org": "BONITA VALLEY COMMUNITY CHURCH",
       "icp": "churches",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "churches--bonita-valley-community-church--mike-teixeira.md"
     },
     {
@@ -484,7 +537,8 @@
       "org": "New Heights Church",
       "icp": "churches",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "churches--new-heights-church--amy-ruth.md"
     },
     {
@@ -493,7 +547,8 @@
       "org": "Manna Church",
       "icp": "churches",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "churches--manna-church--christopher-fletcher.md"
     },
     {
@@ -502,7 +557,8 @@
       "org": "Harvest Christian Fellowship",
       "icp": "churches",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "churches--harvest-christian-fellowship--jared-saavedra.md"
     },
     {
@@ -511,7 +567,8 @@
       "org": "One Church",
       "icp": "churches",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "churches--one-church--nicole-hill.md"
     },
     {
@@ -520,7 +577,8 @@
       "org": "Grace Church San Diego",
       "icp": "churches",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "churches--grace-church-san-diego--scott-laughlin.md"
     },
     {
@@ -529,7 +587,8 @@
       "org": "Olive Baptist Church",
       "icp": "churches",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "churches--olive-baptist-church--jeremy-portmann.md"
     },
     {
@@ -538,7 +597,8 @@
       "org": "Christ Community Church",
       "icp": "churches",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "churches--christ-community-church--eric-wendt.md"
     },
     {
@@ -547,7 +607,8 @@
       "org": "Resurrection Life Church",
       "icp": "churches",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "churches--resurrection-life-church--steve-croft.md"
     },
     {
@@ -556,7 +617,8 @@
       "org": "All Shores Wesleyan Church",
       "icp": "churches",
       "status": "active",
-      "step": null,
+      "step": 2,
+      "was_broken": false,
       "draft": "churches--all-shores-wesleyan-church--gabby-cutler.md"
     }
   ],
