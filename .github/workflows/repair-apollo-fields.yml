@@ -1,0 +1,43 @@
+name: Repair Apollo email fields
+
+# One-off / on-demand: rebuilds every active contact's six email fields from its draft
+# with scripts/draft_fields.py (see scripts/repair_fields.py for why). Dry run by default.
+on:
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: "Write the fields to Apollo (otherwise dry run, report only)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    concurrency:
+      group: outreach-pipeline
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Repair
+        env:
+          APOLLO_API_KEY: ${{ secrets.APOLLO_API_KEY }}
+        run: python3 scripts/repair_fields.py ${{ inputs.apply && '--apply' || '' }}
+      - name: Commit the report
+        if: always()
+        run: |
+          git config user.name "outreach-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/reports/apollo-field-repair.json
+          git diff --cached --quiet || git commit -m "apollo field repair report ($([ '${{ inputs.apply }}' = 'true' ] && echo applied || echo dry run))"
+          for attempt in 1 2 3 4 5; do
+            git push origin "HEAD:${{ github.ref_name }}" && exit 0
+            git fetch origin "${{ github.ref_name }}" && git rebase "origin/${{ github.ref_name }}" || { git rebase --abort; exit 1; }
+          done
+          exit 1
