@@ -176,9 +176,11 @@ For each draft with `status: ready`:
   - Never call any send API directly from this step - the PUSH check above is what actually
     reaches Apollo, and only after a human merge.
 - **Warm tier**: via `scripts/apollo_client.py` / direct Apollo calls —
-  1. Upsert the contact (`apollo_client.py upsert-contact`), writing each drafted email's
-     subject/body into the matching `config/system.yaml` `apollo_custom_fields` id
-     (`cold_email_1_subject`/`_body`, `_2_`, `_3_`) via `typed_custom_fields`.
+  1. Build the six email fields with `python scripts/draft_fields.py <draft.md>` and pass its
+     `typed_custom_fields` output, unchanged, to `apollo_client.py upsert-contact`. **Never
+     build these fields by hand.** If the script refuses a draft, leave it at `status: ready`,
+     fix the draft, and say so in the summary. (2026-11-23: hand-built fields sent 22
+     contacts a first email whose subject was the raw draft text and whose body was email 3.)
   2. Add the contact to `config/domains.yaml` `sequence_id` for that ICP (`add-to-sequence`),
      with a mailbox from that ICP's `mailboxes` list (alternate between the 2 for load
      balance). Both sequences already carry `sequence.emailer_schedule_id` ("Normal Business
