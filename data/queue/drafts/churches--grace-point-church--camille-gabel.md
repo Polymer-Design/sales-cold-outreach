@@ -1,0 +1,72 @@
+---
+contact_name: Camille Gabel
+contact_title: Director of Communications
+organization: Grace Point Church
+icp: churches
+apollo_contact_id: 66fc0ed4676e760001f67ce7
+score_total: 67
+tier: warm
+research_arm: deep
+status: ready
+drafted_at: 2026-12-01
+---
+
+## research
+- Single service, 11am Sundays, one campus (9650 Huebner Road, San Antonio TX); sermons posted to YouTube (@GracePointSATX) (source: WebFetch gracepoint.org, 2026-12-01)
+- Confirmed Planning Center via gracepointsa.churchcenter.com (source: lead-scoring score_notes, scored 2026-11-18)
+- Homepage's main menu renders twice in the markup; Kids/Discipleship/Events/Give/Students links are image-only with no visible text (accessibility gap); typo "Spirt-led" on the mission statement; generic alt text throughout (source: WebFetch gracepoint.org, 2026-12-01)
+- org_data: 140 staff, $7.5M revenue, slight headcount decline (-2.3% 24mo) (source: Apollo org_data, scored 2026-11-18)
+- platform_detect.py: gracepoint.org -> Wix (source: lead-scoring score_notes, scored 2026-11-18)
+
+## proof_used
+- knowledge/case-studies/landmark-church.md (new_build_track - Planning Center/Church Center integration + organic search proof)
+
+## email_1
+subject: two menus, one church
+body: |
+  Hey Camille,
+
+  Grace Point runs Planning Center at gracepointsa.churchcenter.com, but the main site's menu renders twice and the Kids, Give, and Watch buttons are images with no text behind them, invisible to search and screen readers alike.
+
+  We rebuilt Landmark Church's site around one clean, Church Center-connected system, and organic search sessions grew 29.5% with zero paid spend.
+
+  Worth 15 minutes to see what that'd look like for Grace Point?
+
+  God Bless,
+  Ethan
+
+## email_2
+subject: bigger than the site shows
+body: |
+  Hey Camille,
+
+  A church with 140 staff and a $7.5M budget is a serious operation. The website, typos like "Spirt-led" and all, doesn't carry that weight yet.
+
+  We design sites that match the real scale of what's running underneath. Open to a quick call this week?
+
+  God Bless,
+  Ethan
+
+## email_3
+subject: last note from me
+body: |
+  Hey Camille,
+
+  Last note from me. If the site's not a priority right now, no worries at all.
+
+  If it is, happy to show you the Landmark numbers and see if the same fix fits Grace Point. 15 minutes, your call.
+
+  God Bless,
+  Ethan
+
+## fact_check
+result: pass
+checked_at: 2026-12-01
+notes:
+- Duplicate menu, image-only nav buttons, 'Spirt-led' typo -> verified against WebFetch gracepoint.org, 2026-12-01 (re-fetched this session)
+- Planning Center at gracepointsa.churchcenter.com -> matches lead-scoring score_notes (scored 2026-11-18)
+- 140 staff / $7.5M revenue -> matches Apollo org_data recorded at scoring
+- 'organic search sessions grew 29.5% with zero paid spend' -> verified verbatim-compatible against knowledge/case-studies/landmark-church.md Results, status: approved
+- Track consistency: new_build_track lead (Wix), landmark-church.md tagged track: new_build - consistent
+- scripts/voice_check.py: clean. No booking link in any email; one CTA each; 'God Bless,' + 'Ethan' sign-off matches churches convention
+- Word counts: e1 73, e2 49, e3 44 - all within band
