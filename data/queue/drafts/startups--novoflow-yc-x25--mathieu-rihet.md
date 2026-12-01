@@ -9,6 +9,10 @@ tier: warm
 research_arm: deep
 status: ready
 drafted_at: 2026-12-01
+push_blocked_note: >
+  2026-12-01: not pushed. A fresh Apollo people-search for novoflow.io returned 0 matches -
+  no resolvable current contact/email, so not pushed rather than guess an address.
+  Re-check on a future run.
 ---
 
 ## research

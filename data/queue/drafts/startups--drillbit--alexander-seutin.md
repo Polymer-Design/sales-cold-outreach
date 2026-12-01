@@ -9,6 +9,12 @@ tier: warm
 research_arm: light
 status: ready
 drafted_at: 2026-12-01
+push_blocked_note: >
+  2026-12-01: not pushed. A fresh Apollo people-search for drillbit.com returned 0 matches,
+  and the company's own site now 301/308-redirects to drillbit.ai, which also returned 0
+  matches on people-search - no resolvable current contact/email under either domain. Not
+  pushed rather than guess an address. Re-check on a future run, possibly re-ingesting
+  under the drillbit.ai domain directly.
 ---
 
 ## research

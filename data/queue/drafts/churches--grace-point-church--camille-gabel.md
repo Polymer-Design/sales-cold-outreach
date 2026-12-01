@@ -9,6 +9,14 @@ tier: warm
 research_arm: deep
 status: ready
 drafted_at: 2026-12-01
+push_blocked_note: >
+  2026-12-01: not pushed. A fresh Apollo people-search for gracepoint.org returned Camille
+  Gabel's name/title but with email camille@gracepointvegas.com, and the secondary contact
+  Eric King resolved to eric@gracepointchurch.net - neither matches gracepoint.org, and
+  "gracepointvegas" suggests a different, same-named Grace Point congregation in Las Vegas
+  rather than the San Antonio church this draft researched. Not pushed rather than risk
+  sending to the wrong person/church under this name. Re-check both contacts' records
+  before a future run pushes this.
 ---
 
 ## research

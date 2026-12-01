@@ -9,6 +9,12 @@ tier: warm
 research_arm: deep
 status: ready
 drafted_at: 2026-12-01
+push_blocked_note: >
+  2026-12-01: not pushed. A fresh Apollo people-search for usederya.com returned 0 matches
+  (consistent with the company's own site now 301-redirecting to derya.ai), and a
+  people-search for derya.ai also returned 0 matches - no resolvable current contact/email
+  under either domain. Not pushed rather than guess an address. Re-check on a future run,
+  possibly re-ingesting under the derya.ai domain directly.
 ---
 
 ## research
