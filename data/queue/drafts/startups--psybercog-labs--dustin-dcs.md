@@ -13,6 +13,9 @@ push_blocked_note: >
   2026-11-27: fresh Apollo people-search for psybercog.com returned 0 matches - no
   resolvable current contact/email, so not pushed rather than guess an address. Re-check
   on a future run.
+  2026-12-01: re-checked, still 0 matches on a fresh people-search for psybercog.com. Same
+  result 4 days apart now - looks like a dead lead rather than a transient Apollo gap.
+  Flagging for Ethan to decide whether to mark this skipped.
 ---
 
 ## research

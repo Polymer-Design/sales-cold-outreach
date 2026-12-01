@@ -14,6 +14,9 @@ push_blocked_note: >
   contacts/{id} 422s "does not exist"), and a fresh Apollo people-search/contacts-search
   for mozaiq.com and for "Veronika Brackova" both return zero matches - no resolvable
   current email. Not pushed rather than guess an address. Re-check on a future run.
+  2026-12-01: re-checked, still 0 matches on a fresh people-search for mozaiq.com. Same
+  result 4 days apart now - looks like a dead lead rather than a transient Apollo gap.
+  Flagging for Ethan to decide whether to mark this skipped.
 ---
 
 ## research

@@ -7,7 +7,8 @@ apollo_contact_id: 5eb012c43188a900019b5ffe
 score_total: 53
 tier: warm
 research_arm: light
-status: ready
+status: pushed
+pushed_at: 2026-12-01T05:07:42Z
 drafted_at: 2026-11-30
 ---
 

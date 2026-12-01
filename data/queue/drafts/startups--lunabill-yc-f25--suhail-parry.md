@@ -9,6 +9,11 @@ tier: warm
 research_arm: deep
 status: ready
 drafted_at: 2026-11-30
+push_blocked_note: >
+  2026-12-01: not pushed. Fresh Apollo people-search for lunabill.com returned 0 matches -
+  the stored apollo_contact_id (Suhail Parry) and the index's secondary contact (David Day)
+  no longer resolve to a live record, so there's no current email to push to. Not pushed
+  rather than guess an address. Re-check on a future run.
 ---
 
 ## fact_check

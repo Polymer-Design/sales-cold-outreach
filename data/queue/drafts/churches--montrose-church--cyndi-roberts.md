@@ -16,6 +16,11 @@ push_blocked_note: >
   Roberts' email (dave.roberts@montrosechurch.org) resolved cleanly as the secondary
   contact if Ethan wants to push to him instead, or re-check Cyndi's record before next
   run.
+  2026-12-01: re-checked, same mismatch persists (Cyndi Roberts' record still resolves to
+  dionna.williams@montrosechurch.org). 4 days apart now with the same result - this reads
+  like a real data error on Apollo's side, not a transient glitch. Still not pushed.
+  Flagging for Ethan: either push to Dave Roberts instead, or confirm Cyndi's correct
+  email manually before this goes out under her name.
 ---
 
 ## research
