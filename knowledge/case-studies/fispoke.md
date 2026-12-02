@@ -24,16 +24,23 @@ integrations, custom iconography and motion graphics, a discovery/positioning wo
 CMS training for the team. Tier: Custom, $14,600. Projected timeline: 16-18 weeks.
 
 ## Results
-Proof is thin here — the client-side metrics (post-launch traffic/conversion, organic
-search movement, AI/AEO visibility, pipeline attribution) are all still marked "to confirm"
-pending a GA4 pull and HubSpot reconciliation, so none of them are citable yet. A PageSpeed
-comparison isn't a valid claim either — the old Wix site already scored 92 Performance.
-Lean on scope and the before-state instead: no CMS, no structured data, zero organic-driven
-demo requests, now a 25-page CMS-driven Webflow build with SEO/AEO built in.
+- 7x more site traffic in the first 100 days post-launch, by average sessions/day (GA4: 2,155
+  sessions in the 90 days pre-launch vs. 17,000 in the 100 days post-launch). That full number
+  includes Fispoke's own launch email and LinkedIn push; engaged sessions alone still beat the
+  old pace by 73% per day.
+- 25% more demo requests per month (HubSpot): 2.7/month across the 12 months pre-launch vs.
+  3.3/month in the first 100 days post-launch.
+- Early signal only, not yet citable broadly: time from demo request to signed deal dropped
+  from an 86-day average to 9 days on the first post-launch deals. Based on just 1-2 deals so
+  far — don't lead with this until it holds across 5+ deals.
+- Not yet citable: inbound-lead growth (~40%, pending a dedup check), organic-search
+  attribution, AI/AEO visibility, and win rate (the pre/post lead pools aren't comparable yet —
+  Fispoke's sales cycle runs ~86 days and the post-launch window is only 100 days so far). Page
+  speed isn't a valid before/after claim either; the old Wix site already scored 92 Performance.
 
 ## Quotable lines for emails
-- "Fispoke moved off Wix onto a 25-page, CMS-driven Webflow build so their own team can
-  publish without touching code."
+- "Fispoke saw 7x more site traffic and 25% more demo requests per month in the first 100 days
+  after moving off Wix onto a CMS-driven Webflow build."
 - "Polymer took a complex fintech product and turned it into a website that makes
   institutional buyers take us seriously." — Nathan Berk, Co-Founder & CTO, Fispoke
 - "We built in SEO, AEO, and structured data from scratch — the old Wix site had none of it."
