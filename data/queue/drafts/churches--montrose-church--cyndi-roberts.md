@@ -21,6 +21,12 @@ push_blocked_note: >
   like a real data error on Apollo's side, not a transient glitch. Still not pushed.
   Flagging for Ethan: either push to Dave Roberts instead, or confirm Cyndi's correct
   email manually before this goes out under her name.
+  2026-12-02: re-checked again - Cyndi Roberts no longer appears in people-search for
+  montrosechurch.org at all (only Dave Roberts, dave.roberts@montrosechurch.org, resolves
+  now). Looks increasingly like Cyndi's record is gone/stale rather than a one-off
+  mismatch. Still not pushed - this draft is written to "Cyndi" by name throughout, so
+  redirecting to Dave would need a fresh draft, not a recipient swap. Needs Ethan's call:
+  recycle this lead for a Dave-addressed redraft, or drop it.
 ---
 
 ## research

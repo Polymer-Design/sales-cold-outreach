@@ -15,6 +15,8 @@ push_blocked_note: >
   people-search for derya.ai also returned 0 matches - no resolvable current contact/email
   under either domain. Not pushed rather than guess an address. Re-check on a future run,
   possibly re-ingesting under the derya.ai domain directly.
+  2026-12-02: re-checked, still 0 matches on both usederya.com and derya.ai. Same result
+  as 2026-12-01. Still not pushed.
 ---
 
 ## research

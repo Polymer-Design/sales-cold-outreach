@@ -15,6 +15,8 @@ push_blocked_note: >
   matches on people-search - no resolvable current contact/email under either domain. Not
   pushed rather than guess an address. Re-check on a future run, possibly re-ingesting
   under the drillbit.ai domain directly.
+  2026-12-02: re-checked, still 0 matches on both drillbit.com and drillbit.ai. Same
+  result as 2026-12-01. Still not pushed.
 ---
 
 ## research

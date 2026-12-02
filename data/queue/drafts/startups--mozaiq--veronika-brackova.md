@@ -17,6 +17,8 @@ push_blocked_note: >
   2026-12-01: re-checked, still 0 matches on a fresh people-search for mozaiq.com. Same
   result 4 days apart now - looks like a dead lead rather than a transient Apollo gap.
   Flagging for Ethan to decide whether to mark this skipped.
+  2026-12-02: re-checked again, still 0 matches for mozaiq.com. Third check, third zero.
+  Still not pushed.
 ---
 
 ## research

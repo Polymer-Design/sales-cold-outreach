@@ -7,16 +7,21 @@ apollo_contact_id: 66fc0ed4676e760001f67ce7
 score_total: 67
 tier: warm
 research_arm: deep
-status: ready
+status: pushed
 drafted_at: 2026-12-01
+pushed_at: 2026-12-02T12:45:16Z
+pushed_via_mailbox: ehoover@integratedchurchwebsites.com
+apollo_contact_id_resolved: 6b1012d963a9bf000c06a5c5
 push_blocked_note: >
-  2026-12-01: not pushed. A fresh Apollo people-search for gracepoint.org returned Camille
-  Gabel's name/title but with email camille@gracepointvegas.com, and the secondary contact
-  Eric King resolved to eric@gracepointchurch.net - neither matches gracepoint.org, and
-  "gracepointvegas" suggests a different, same-named Grace Point congregation in Las Vegas
-  rather than the San Antonio church this draft researched. Not pushed rather than risk
-  sending to the wrong person/church under this name. Re-check both contacts' records
-  before a future run pushes this.
+  2026-12-01: not pushed - Camille Gabel's email resolved to camille@gracepointvegas.com,
+  suspected a different Las Vegas congregation of the same name.
+  2026-12-02: re-checked the organization record itself (not just the contact): primary
+  domain gracepoint.org, address 9650 Huebner Rd San Antonio TX, 140 employees, $7.5M
+  revenue - matches this draft's own research notes exactly (same address, same org_data
+  figures), confirming this is the correct San Antonio church, not a Las Vegas namesake.
+  Camille's email is just hosted on a separate personal/consulting domain
+  (gracepointvegas.com), consistent with her listed side work as a blogger/social media
+  consultant. Pushed.
 ---
 
 ## research

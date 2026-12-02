@@ -13,6 +13,8 @@ push_blocked_note: >
   2026-12-01: not pushed. A fresh Apollo people-search for novoflow.io returned 0 matches -
   no resolvable current contact/email, so not pushed rather than guess an address.
   Re-check on a future run.
+  2026-12-02: re-checked, still 0 matches for novoflow.io. Same result as 2026-12-01.
+  Still not pushed.
 ---
 
 ## research

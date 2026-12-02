@@ -14,6 +14,8 @@ push_blocked_note: >
   the stored apollo_contact_id (Suhail Parry) and the index's secondary contact (David Day)
   no longer resolve to a live record, so there's no current email to push to. Not pushed
   rather than guess an address. Re-check on a future run.
+  2026-12-02: re-checked, still 0 matches for lunabill.com. Same result as 2026-12-01.
+  Still not pushed.
 ---
 
 ## fact_check

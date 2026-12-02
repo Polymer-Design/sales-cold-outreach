@@ -7,17 +7,17 @@ apollo_contact_id: 63dab4ca6a3793000141342d
 score_total: 68
 tier: warm
 research_arm: deep
-status: ready
+status: pushed
 drafted_at: 2026-12-01
+pushed_at: 2026-12-02T12:44:48Z
+pushed_via_mailbox: ethan@growwithpolymer.com
+apollo_contact_id_resolved: 6b1012bdd3a587000c3c1ab4
 push_blocked_note: >
-  2026-12-01: not pushed. A fresh Apollo people-search for wafer.ai returned 3 different
-  decision-makers (Eugene Ye, Steven Arellano, JV Cosico) but not Emilio Andere, the
-  contact this lead was scored and drafted against. Could be a real contact-list change
-  (post-Series-A hiring) or just a different page/ranking of results, not a hard
-  zero-match like a dead lead - genuinely ambiguous either way. Not pushed rather than
-  guess which contact is current. Re-check before a future run pushes this; Eugene Ye
-  (eugene@wafer.ai), Steven Arellano (steve@wafer.ai), and JV Cosico (jv@wafer.ai) are
-  live alternates if Emilio Andere's record turns out to be stale.
+  2026-12-01: not pushed that day - a people-search for wafer.ai returned 3 other
+  decision-makers (Eugene Ye, Steven Arellano, JV Cosico) but not Emilio Andere.
+  2026-12-02: re-checked, Emilio Andere now resolves cleanly (emilio@wafer.ai, verified,
+  same apollo_contact_id as this draft) alongside the other 3 - looks like the earlier
+  miss was a transient Apollo result-ordering gap, not a real departure. Pushed.
 ---
 
 ## research
