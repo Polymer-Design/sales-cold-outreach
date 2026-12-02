@@ -55,6 +55,26 @@ per ICP).
   `deep`, 80 `light` (per `funnel.py stats`). Closer to the 100/arm minimum but still under it
   on both arms - still collecting, no verdict. 0 replies across all 197 sends regardless of
   arm, so even once the sample bar clears there's no signal yet to read.
+- **Update 2026-12-02 (biweekly review):** both arms clear the 100/arm minimum for the first
+  time: deep 126 sends (0.8% reply), light 123 sends (0.8% reply) - identical reply rates, no
+  lift either direction. Still propose-only regardless (cost/architecture lever, not copy),
+  per this experiment's own guardrail. **Caveat:** light arm's one reply (Mark Morinishi,
+  Peninsula Covenant Church) came from a contact who received the corrupted email from the
+  2026-12-01 field-write incident (issue #36), not the real tested copy - so the result is
+  thinner than the raw numbers suggest. Holding off on any propose-only verdict until a second,
+  uncontaminated reply lands on either arm. See `data/reports/2026-12-02-review.md`.
+
+Reviewed 2026-12-02 (biweekly review): volume up to 294 cumulative sends (190 startups, 104
+churches). Headline finding: the churches sequence has an 11% cumulative opt-out rate
+(Apollo's own `opt_out_rate` field, 11/100 delivered) - well past this skill's 1% alarm line,
+and no longer a single-mailbox-single-week thing (the mailbox flagged last review was clean
+this week). Recommended pausing new church-track adds campaign-wide pending Ethan's review.
+Separately, found and filed issue #42: 9 PR-approved hot-tier drafts have been stuck
+unpushed for up to 7 days despite the daily pipeline being told to push them first every run -
+verified directly against Apollo, none of the 9 contacts exist there. First two real replies
+ever logged this period, but both unreadable (Apollo API gap, issue #39) and one is
+contaminated by the corrupted-email incident. See `data/reports/2026-12-02-review.md` for the
+full breakdown.
 
 Reviewed 2026-11-15 (biweekly review): volume up to 197 cumulative sends (142 startups, 55
 churches), cost-cap fix from 2026-11-03 holding clean (no skipped runs since). New finding:
