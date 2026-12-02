@@ -9,6 +9,10 @@ tier: warm
 research_arm: light
 status: ready
 drafted_at: 2026-12-02
+push_blocked_note: >
+  2026-12-02: not pushed at push time. Fresh Apollo people-search for teamsponge.xyz
+  returned 0 matches (same day the lead was scored and drafted) - Eric Zhang's record no
+  longer resolves. Not pushed rather than guess an address. Re-check on a future run.
 ---
 
 ## research
