@@ -9,6 +9,16 @@ tier: hot
 research_arm: light
 status: hot_approved
 drafted_at: 2026-11-25
+push_blocked_note: >
+  2026-12-02: not pushed. Org record for cbcderry.org still matches (name "Calvary Bible
+  Church", primary_domain cbcderry.org, Derry NH) and Dan Johnson's apollo id still
+  resolves, but his current email is dan.johnson@calvarybible.org - a different domain
+  than the one this lead was researched/drafted against. Two other contacts at the org
+  also resolve on two more different domains (mwicks@calvarybible.com,
+  sofiac@calvarybiblechurch.org), so this looks like a genuinely messy multi-domain Apollo
+  record, not a clean rebrand. Not pushed rather than guess which domain is current and
+  risk an approved draft going to the wrong (or a bounced) address. Re-check on a future
+  run, ideally by checking which domain cbcderry.org actually redirects to today.
 ---
 
 ## research

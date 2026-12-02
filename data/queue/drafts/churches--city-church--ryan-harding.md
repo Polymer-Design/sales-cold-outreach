@@ -9,6 +9,17 @@ tier: hot
 research_arm: light
 status: hot_approved
 drafted_at: 2026-11-30
+push_blocked_note: >
+  2026-12-02: not pushed. Org record for citychurchmadison.org still matches (name "City
+  Church", primary_domain citychurchmadison.org, Madison WI) and Ryan Harding's apollo id
+  still resolves, but his current email is ryan@citychurchgnv.com - Gainesville, not
+  Madison. A different contact at the same org id, Jeremy Young, does resolve cleanly on
+  @citychurchmadison.org. "City Church" is a very common congregation name; this looks
+  like either Ryan moved to an unrelated same-named church or an Apollo person/org mixup,
+  not a safe match for Madison-specific research this draft was written against. Not
+  pushed rather than risk sending Madison-specific copy to a Gainesville contact. Re-check
+  on a future run; Jeremy Young (jyoung@citychurchmadison.org) is a live alternate at the
+  actually-researched church if Ethan wants to redraft for him instead.
 ---
 
 ## fact_check

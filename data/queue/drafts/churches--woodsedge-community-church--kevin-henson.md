@@ -7,8 +7,11 @@ apollo_contact_id: 54ab045874686908c8bd261e
 score_total: 85
 tier: hot
 research_arm: deep
-status: hot_approved
+status: pushed
 drafted_at: 2026-11-25
+pushed_at: 2026-12-02T12:43:54Z
+pushed_via_mailbox: ethan@integratedchurchwebsites.com
+apollo_contact_id_resolved: 6b1012847c86860018ac1c72
 ---
 
 ## research
