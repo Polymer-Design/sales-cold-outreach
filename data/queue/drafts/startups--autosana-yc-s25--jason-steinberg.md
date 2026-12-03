@@ -9,6 +9,10 @@ tier: warm
 research_arm: light
 status: ready
 drafted_at: 2026-12-03
+push_blocked_note: >
+  2026-12-03: not pushed at push time. Fresh Apollo people-search for autosana.ai returned
+  0 matches (same day drafted) - Jason Steinberg's record no longer resolves. Not pushed
+  rather than guess an address. Re-check on a future run.
 ---
 
 ## research
