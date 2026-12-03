@@ -17,6 +17,8 @@ push_blocked_note: >
   possibly re-ingesting under the derya.ai domain directly.
   2026-12-02: re-checked, still 0 matches on both usederya.com and derya.ai. Same result
   as 2026-12-01. Still not pushed.
+  2026-12-03: re-checked, still 0 matches on both domains. 3rd consecutive zero. Still not
+  pushed.
 ---
 
 ## research

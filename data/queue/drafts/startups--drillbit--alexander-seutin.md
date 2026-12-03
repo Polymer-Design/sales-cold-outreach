@@ -16,7 +16,9 @@ push_blocked_note: >
   pushed rather than guess an address. Re-check on a future run, possibly re-ingesting
   under the drillbit.ai domain directly.
   2026-12-02: re-checked, still 0 matches on both drillbit.com and drillbit.ai. Same
-  result as 2026-12-01. Still not pushed.
+  result as 2026-12-01.
+  2026-12-03: re-checked, still 0 matches on both domains. 3rd consecutive zero. Still not
+  pushed. Still not pushed.
 ---
 
 ## research

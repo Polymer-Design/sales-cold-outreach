@@ -14,6 +14,8 @@ push_blocked_note: >
   no resolvable current contact/email, so not pushed rather than guess an address.
   Re-check on a future run.
   2026-12-02: re-checked, still 0 matches for novoflow.io. Same result as 2026-12-01.
+  2026-12-03: re-checked, still 0 matches for novoflow.io. 3rd consecutive zero. Still not
+  pushed.
   Still not pushed.
 ---
 

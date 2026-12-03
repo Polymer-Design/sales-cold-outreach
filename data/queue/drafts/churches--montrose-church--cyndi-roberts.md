@@ -27,6 +27,10 @@ push_blocked_note: >
   mismatch. Still not pushed - this draft is written to "Cyndi" by name throughout, so
   redirecting to Dave would need a fresh draft, not a recipient swap. Needs Ethan's call:
   recycle this lead for a Dave-addressed redraft, or drop it.
+  2026-12-03: re-checked again - same result, only Dave Roberts resolves for
+  montrosechurch.org. Still not pushed. This is the 4th check (11-27, 12-01, 12-02, 12-03)
+  with Cyndi never resolving since the first mismatch - treating as settled, not transient.
+  Needs Ethan's call per above.
 ---
 
 ## research

@@ -16,6 +16,8 @@ push_blocked_note: >
   rather than guess an address. Re-check on a future run.
   2026-12-02: re-checked, still 0 matches for lunabill.com. Same result as 2026-12-01.
   Still not pushed.
+  2026-12-03: re-checked, still 0 matches for lunabill.com. 3rd consecutive zero. Still
+  not pushed.
 ---
 
 ## fact_check

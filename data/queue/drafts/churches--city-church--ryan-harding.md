@@ -20,6 +20,18 @@ push_blocked_note: >
   pushed rather than risk sending Madison-specific copy to a Gainesville contact. Re-check
   on a future run; Jeremy Young (jyoung@citychurchmadison.org) is a live alternate at the
   actually-researched church if Ethan wants to redraft for him instead.
+  2026-12-03: re-checked - same organization_id now returns 4 "Executive Pastor"/leadership
+  contacts across 4 unrelated cities/domains: Ryan Harding (ryan@citychurchgnv.com,
+  Gainesville FL), Jeremy Young (jyoung@citychurchmadison.org, but personal city listed as
+  Murfreesboro TN - doesn't match Madison either), Jason Bellar (jason@citychurchcle.com,
+  Cleveland OH), Sarah Hooley (sarah@forthecity.com, Fort Wayne IN). This is not a one-off
+  mismatch - Apollo has merged several distinct, same-named "City Church" congregations
+  into one organization_id, so no contact under this org_id can be trusted to match the
+  Madison-specific research this draft was written against, including Jeremy Young
+  (previously suggested as the safe alternate - his own city field doesn't match Madison
+  either). Still not pushed. Recommend Ethan mark this skipped rather than keep re-checking
+  - there's no contact left to safely redirect to without fresh, independent verification
+  of who's actually Executive Pastor at citychurchmadison.org (Madison, WI) today.
 ---
 
 ## fact_check

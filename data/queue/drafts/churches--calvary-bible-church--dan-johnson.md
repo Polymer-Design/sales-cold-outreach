@@ -19,6 +19,18 @@ push_blocked_note: >
   record, not a clean rebrand. Not pushed rather than guess which domain is current and
   risk an approved draft going to the wrong (or a bounced) address. Re-check on a future
   run, ideally by checking which domain cbcderry.org actually redirects to today.
+  2026-12-03: re-checked - same 3 contacts resolve under organization_id 559236bb7369642529ec5500
+  (cbcderry.org / Derry NH / 200 employees / founded 1967), same 3 different email domains.
+  New finding that raises the bar on this: Sofia Calderon's own headline on her matched
+  record reads "Creative Art Director at Calvary Bible Church, Burbank California" - a
+  different city/state than the researched org (Derry, NH). Dan Johnson's personal
+  location also resolves to Kalamazoo, MI, not Derry. This looks less like one church with
+  three email domains and more like Apollo having merged multiple, unrelated
+  "Calvary Bible Church" congregations (Derry NH, Burbank CA, possibly others) under a
+  single organization_id - the same failure mode confirmed today on the City Church hot
+  lead (see that draft's note). Still not pushed. Recommend Ethan verify Dan Johnson's
+  actual employer directly (LinkedIn: dan-johnson-31bbb418) before this goes out, rather
+  than trusting Apollo's org match here.
 ---
 
 ## research

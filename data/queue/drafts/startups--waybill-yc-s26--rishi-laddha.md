@@ -13,6 +13,8 @@ push_blocked_note: >
   2026-12-02: not pushed at push time. Fresh Apollo people-search for waybill.to returned
   0 matches (same day the lead was scored and drafted) - Rishi Laddha's record no longer
   resolves. Not pushed rather than guess an address. Re-check on a future run.
+  2026-12-03: re-checked, still 0 matches for waybill.to. Same result as 2026-12-02. Still
+  not pushed.
 ---
 
 ## research

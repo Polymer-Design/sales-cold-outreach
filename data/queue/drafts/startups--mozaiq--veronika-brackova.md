@@ -19,6 +19,9 @@ push_blocked_note: >
   Flagging for Ethan to decide whether to mark this skipped.
   2026-12-02: re-checked again, still 0 matches for mozaiq.com. Third check, third zero.
   Still not pushed.
+  2026-12-03: re-checked again, still 0 matches for mozaiq.com. 4th check, 4th zero over
+  a week (11-27 to 12-03). Flagging for Ethan to mark this skipped - this reads as a dead
+  lead, not an Apollo gap.
 ---
 
 ## research
