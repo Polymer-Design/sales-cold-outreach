@@ -7,7 +7,10 @@ apollo_contact_id: 69674ed236474900012d8bc4
 score_total: 66
 tier: warm
 research_arm: light
-status: ready
+status: pushed
+pushed_at: 2026-12-04T13:15:38Z
+pushed_via_mailbox: ehoover@growwithpolymer.com
+apollo_contact_id_resolved: 6b12bcf988b1fd0020cf4bfb
 drafted_at: 2026-12-02
 push_blocked_note: >
   2026-12-02: not pushed at push time. Fresh Apollo people-search for teamsponge.xyz
