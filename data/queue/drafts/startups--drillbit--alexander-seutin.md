@@ -7,7 +7,10 @@ apollo_contact_id: 66f1661facec550001a408b8
 score_total: 62
 tier: warm
 research_arm: light
-status: ready
+status: pushed
+pushed_at: 2026-12-04T13:14:00Z
+pushed_via_mailbox: ethan@growwithpolymer.com
+apollo_contact_id_resolved: 6b12bc9892dd7c001cdabb11
 drafted_at: 2026-12-01
 push_blocked_note: >
   2026-12-01: not pushed. A fresh Apollo people-search for drillbit.com returned 0 matches,
