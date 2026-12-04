@@ -7,7 +7,10 @@ apollo_contact_id: 6539ec4c3679320001a62239
 score_total: 69
 tier: warm
 research_arm: deep
-status: ready
+status: pushed
+pushed_at: 2026-12-04T13:13:53Z
+pushed_via_mailbox: ehoover@growwithpolymer.com
+apollo_contact_id_resolved: 6b12bc90e00d520010c5ba19
 drafted_at: 2026-12-01
 push_blocked_note: >
   2026-12-01: not pushed. A fresh Apollo people-search for usederya.com returned 0 matches
