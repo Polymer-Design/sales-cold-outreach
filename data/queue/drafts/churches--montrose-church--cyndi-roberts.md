@@ -31,6 +31,13 @@ push_blocked_note: >
   montrosechurch.org. Still not pushed. This is the 4th check (11-27, 12-01, 12-02, 12-03)
   with Cyndi never resolving since the first mismatch - treating as settled, not transient.
   Needs Ethan's call per above.
+  2026-12-04: re-checked via people/bulk_match on Cyndi's apollo id directly (not just
+  domain people-search) - matched (high confidence, still shows current employment at
+  Montrose Church) but email_status: unavailable, no email returned at all now, a step
+  further than the dionna.williams@ mismatch first seen 11-27. 5th check with the same
+  contact unusable. Still not pushed - this needs Ethan's call per the 2026-12-02/12-03
+  notes above (redraft for Dave Roberts, or drop), not a decision an automated push step
+  should make on its own.
 ---
 
 ## research
