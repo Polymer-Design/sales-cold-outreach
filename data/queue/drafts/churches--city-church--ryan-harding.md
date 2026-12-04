@@ -7,7 +7,7 @@ apollo_contact_id: 55d6f0e9f3e5bb769400165a
 score_total: 88
 tier: hot
 research_arm: light
-status: hot_approved
+status: skipped
 drafted_at: 2026-11-30
 push_blocked_note: >
   2026-12-02: not pushed. Org record for citychurchmadison.org still matches (name "City
@@ -32,6 +32,12 @@ push_blocked_note: >
   either). Still not pushed. Recommend Ethan mark this skipped rather than keep re-checking
   - there's no contact left to safely redirect to without fresh, independent verification
   of who's actually Executive Pastor at citychurchmadison.org (Madison, WI) today.
+  2026-12-04: re-checked via a fresh people-search on citychurchmadison.org - identical 4
+  contacts/cities/domains as 2026-12-03, last_refreshed_at unchanged (no new Apollo data).
+  Per this note's own 2026-12-03 recommendation, marking skipped rather than holding
+  hot_approved indefinitely with no safe contact to push to. If Ethan verifies who's
+  actually Executive Pastor at citychurchmadison.org independently, this can be redrafted
+  from scratch against that contact.
 ---
 
 ## fact_check

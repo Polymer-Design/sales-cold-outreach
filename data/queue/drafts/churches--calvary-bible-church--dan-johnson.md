@@ -31,6 +31,13 @@ push_blocked_note: >
   lead (see that draft's note). Still not pushed. Recommend Ethan verify Dan Johnson's
   actual employer directly (LinkedIn: dan-johnson-31bbb418) before this goes out, rather
   than trusting Apollo's org match here.
+  2026-12-04: re-checked via a fresh people-search on cbcderry.org - identical 3
+  contacts/domains as 2026-12-03, last_refreshed_at unchanged (no new Apollo data, nothing
+  for an agent to resolve further here). Still not pushed. Leaving at hot_approved rather
+  than skipping outright, since (unlike the City Church hot lead) this one still has a
+  plausible single real contact (Dan Johnson) pending a human LinkedIn check, not a
+  confirmed dead end - needs Ethan's manual verification (dan-johnson-31bbb418) before
+  either pushing or skipping.
 ---
 
 ## research
