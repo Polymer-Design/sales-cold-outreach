@@ -7,7 +7,10 @@ apollo_contact_id: 680fc6d87273d90001af6f7c
 score_total: 64
 tier: warm
 research_arm: deep
-status: ready
+status: pushed
+pushed_at: 2026-12-04T13:15:00Z
+pushed_via_mailbox: ehoover@growwithpolymer.com
+apollo_contact_id_resolved: 6b12bcd34e81a70010adbbb9
 drafted_at: 2026-12-01
 push_blocked_note: >
   2026-12-01: not pushed. A fresh Apollo people-search for novoflow.io returned 0 matches -
