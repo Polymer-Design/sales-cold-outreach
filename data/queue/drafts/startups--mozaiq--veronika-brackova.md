@@ -7,7 +7,11 @@ apollo_contact_id: 6a6e6a7b6af15a00014357cc
 score_total: 63
 tier: warm
 research_arm: light
-status: ready
+status: pushed
+pushed_at: 2026-12-04T13:14:44Z
+pushed_via_mailbox: ethan@growwithpolymer.com
+apollo_contact_id_resolved: 6b12bcbd4b4dc50010d0e1bc
+apollo_person_id_resolved: 6b0636003b157b000160b8cd
 drafted_at: 2026-11-26
 push_blocked_note: >
   2026-11-27: not pushed. The stored apollo_contact_id does not resolve (GET
@@ -22,6 +26,12 @@ push_blocked_note: >
   2026-12-03: re-checked again, still 0 matches for mozaiq.com. 4th check, 4th zero over
   a week (11-27 to 12-03). Flagging for Ethan to mark this skipped - this reads as a dead
   lead, not an Apollo gap.
+  2026-12-04: re-checked - mozaiq.com now resolves again, Veronika Brackova (same name,
+  org, title "Founder & COO") under a NEW apollo person id (6b0636003b157b000160b8cd,
+  verified email veronika@mozaiq.com) - the old id (6a6e6a7b6af15a00014357cc, dead since
+  11-27) looks like it was dropped/re-indexed by Apollo rather than this being a different
+  person. Pushed under the new id/email - same person, org and title as this draft was
+  written against, not the kind of cross-org mismatch that blocked other leads this run.
 ---
 
 ## research
