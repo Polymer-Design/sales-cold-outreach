@@ -7,7 +7,10 @@ apollo_contact_id: 60bf78e75efdb700015349a2
 score_total: 68
 tier: warm
 research_arm: deep
-status: ready
+status: pushed
+pushed_at: 2026-12-04T13:15:46Z
+pushed_via_mailbox: ethan@growwithpolymer.com
+apollo_contact_id_resolved: 6b12bd0101cd110014bf2c12
 drafted_at: 2026-12-02
 push_blocked_note: >
   2026-12-02: not pushed at push time. Fresh Apollo people-search for waybill.to returned
