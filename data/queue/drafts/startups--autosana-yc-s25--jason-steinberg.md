@@ -7,7 +7,10 @@ apollo_contact_id: 613852f9e5384a0001f8e773
 score_total: 64
 tier: warm
 research_arm: light
-status: ready
+status: pushed
+pushed_at: 2026-12-04T13:13:44Z
+pushed_via_mailbox: ethan@growwithpolymer.com
+apollo_contact_id_resolved: 6b12bc87ff4ce2000c9628c0
 drafted_at: 2026-12-03
 push_blocked_note: >
   2026-12-03: not pushed at push time. Fresh Apollo people-search for autosana.ai returned
