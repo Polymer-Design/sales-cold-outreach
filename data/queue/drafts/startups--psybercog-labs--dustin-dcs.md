@@ -7,7 +7,10 @@ apollo_contact_id: 66f68a5b6c53a50001a9d421
 score_total: 70
 tier: warm
 research_arm: light
-status: ready
+status: pushed
+pushed_at: 2026-12-04T13:15:08Z
+pushed_via_mailbox: ethan@growwithpolymer.com
+apollo_contact_id_resolved: 6b12bcdbd3c65400160fac85
 drafted_at: 2026-11-27
 push_blocked_note: >
   2026-11-27: fresh Apollo people-search for psybercog.com returned 0 matches - no
@@ -21,6 +24,13 @@ push_blocked_note: >
   2026-12-03: re-checked again, still 0 matches for psybercog.com. 4th check, 4th zero
   over a week (11-27 to 12-03). Flagging for Ethan to mark this skipped - this reads as a
   dead lead, not an Apollo gap.
+  2026-12-04: re-checked - same apollo_contact_id (66f68a5b6c53a50001a9d421) now resolves
+  via people/bulk_match with a verified email, dustin.sachs@psybercog.com - matches the
+  lead record's psybercog.com domain exactly. Apollo's organization_name on the match came
+  back "PsyberDecision Technologies" rather than "PsyberCog Labs" - likely the registered
+  legal entity behind the PsyberCog brand (domain/email/person all still match), not a
+  different company, so pushed. Funnel/Apollo org field reflects the legal name Apollo
+  returned.
 ---
 
 ## research
