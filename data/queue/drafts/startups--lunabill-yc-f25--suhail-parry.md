@@ -7,7 +7,10 @@ apollo_contact_id: 6a5bd94e3f9b580001289b80
 score_total: 52
 tier: warm
 research_arm: deep
-status: ready
+status: pushed
+pushed_at: 2026-12-04T13:14:08Z
+pushed_via_mailbox: ehoover@growwithpolymer.com
+apollo_contact_id_resolved: 6b12bc9f0ffa1400183041df
 drafted_at: 2026-11-30
 push_blocked_note: >
   2026-12-01: not pushed. Fresh Apollo people-search for lunabill.com returned 0 matches -
