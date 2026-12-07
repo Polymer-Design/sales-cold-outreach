@@ -38,6 +38,10 @@ push_blocked_note: >
   contact unusable. Still not pushed - this needs Ethan's call per the 2026-12-02/12-03
   notes above (redraft for Dave Roberts, or drop), not a decision an automated push step
   should make on its own.
+  2026-12-07: re-checked via people-search on montrosechurch.org - same result, only Dave
+  Roberts resolves. 6th consecutive check (11-27, 12-01, 12-02, 12-03, 12-04, now 12-07)
+  with Cyndi unusable. Escalated to Ethan directly via notify.py rather than continuing to
+  re-check; still not pushed.
 ---
 
 ## research

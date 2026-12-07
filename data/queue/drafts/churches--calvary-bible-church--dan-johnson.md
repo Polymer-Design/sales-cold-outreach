@@ -38,6 +38,11 @@ push_blocked_note: >
   plausible single real contact (Dan Johnson) pending a human LinkedIn check, not a
   confirmed dead end - needs Ethan's manual verification (dan-johnson-31bbb418) before
   either pushing or skipping.
+  2026-12-07: re-checked via fresh people-search on cbcderry.org - identical result again
+  (Dan Johnson, dan.johnson@calvarybible.org, city Kalamazoo MI). 4th consecutive identical
+  check (12-02, 12-03, 12-04, now 12-07) - nothing left for an automated re-check to
+  resolve. Escalated to Ethan directly via notify.py rather than re-checking again next
+  run; still not pushed.
 ---
 
 ## research
