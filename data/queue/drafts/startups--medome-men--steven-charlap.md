@@ -9,6 +9,16 @@ tier: warm
 research_arm: light
 status: ready
 drafted_at: 2026-12-08
+push_blocked_note: >
+  2026-12-08: contact upserted into Apollo (contact_id 6b1806885114830018ef548f, email
+  stevencharlap@medome.ai) but add-to-sequence returned skipped_contact_ids:
+  {"...": "contacts_with_job_change"} - Apollo's own job-change safety check refused to
+  enroll him, consistent with the medome.ai/medomemen.com dual-domain pattern already
+  noted in this draft's research (same identity, confirmed via medome.ai explicitly
+  linking to medomemen.com as Steven Charlap's "separate, private program," but Apollo's
+  employment-history data for this contact looks recent/unsettled enough to trigger its
+  own guard). Not pushed. Re-check next run - if the flag clears, push normally; if not,
+  needs Ethan's call on whether to push anyway or verify the contact manually first.
 ---
 
 ## research
