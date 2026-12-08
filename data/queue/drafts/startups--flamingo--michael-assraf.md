@@ -7,8 +7,17 @@ apollo_contact_id: 61092f67258ebe0001d041a5
 score_total: 76
 tier: hot
 research_arm: light
-status: hot_approved
+status: pushed
 drafted_at: 2026-12-07
+pushed_at: 2026-12-08
+push_note: >
+  2026-12-08: Apollo's verified email for Michael Assraf is michael@flamingo.cx while the
+  org's primary/website domain is flamingo.run - confirmed via curl that flamingo.cx
+  redirects to flamingo.run, and Apollo's org record (Miami address, 42 employees,
+  founded 2025, headcount growth figures) matches this lead's own org_data exactly. Same
+  single high-confidence contact on both lookups (people/match by id and a fresh
+  domain-based people-search), unlike the Calvary Bible/Montrose Church cases where
+  different domains resolved to different people/locations. Pushed.
 ---
 
 ## research

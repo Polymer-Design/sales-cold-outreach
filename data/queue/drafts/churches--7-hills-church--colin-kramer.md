@@ -7,8 +7,9 @@ apollo_contact_id: 5d53c232f651253a323b1de9
 score_total: 85
 tier: hot
 research_arm: deep
-status: hot_approved
+status: pushed
 drafted_at: 2026-12-07
+pushed_at: 2026-12-08
 ---
 
 ## research
