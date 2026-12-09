@@ -56,7 +56,8 @@ body: |
 
   A Squarespace site usually means one or two people can comfortably make changes to it. A staff near 100 outgrows that fast.
 
-  Landmark Church had the same bottleneck before a Webflow CMS migration, and their sermon-related traffic alone went from 59 sessions to 2,799 afterward.
+  For a sense of what a rebuild can do, the church site we built at coastalcc.org loads in
+  0.9 seconds on desktop.
 
   Open to a quick call this week?
 
