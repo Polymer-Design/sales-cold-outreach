@@ -13,11 +13,15 @@ import { dispatchCallBooked } from "@/lib/github";
 // The two original website intros have a fixed ICP. The general intro call (Dec 2026,
 // the website's main CTA, Foundations-first) can be anyone, so its ICP and offer come
 // from two of its booking questions instead (see readIcp/readOffer below).
-type Route = { icp: "startups" | "churches" | "from-answers"; offer: "website" | "from-answers" };
+type Route = { icp: "startups" | "churches" | "from-answers"; offer: "website" | "systems" | "from-answers" };
 const SLUG_TO_ROUTE: Record<string, Route> = {
   intro: { icp: "startups", offer: "website" },
   "church-website-intro-call": { icp: "churches", offer: "website" },
   "intro-call": { icp: "from-answers", offer: "from-answers" },
+  // AI & Systems intro (Dec 2026). Always the systems offer; church vs business comes
+  // from the answers. Its form uses Cal.com's built-in "title" field relabeled as
+  // Organization Name and "notes" relabeled as "Where does your team feel stuck".
+  "ai-systems-intro-call": { icp: "from-answers", offer: "systems" },
 };
 
 type CalResponse = { label?: string; value?: unknown };
@@ -59,12 +63,23 @@ function readOffer(responses: Record<string, CalResponse> | undefined): "website
   return "unsure";
 }
 
-// "What kind of organization?" (identifier org_type), falling back to a pastor role.
-// Everything that isn't a church uses the startups lane (businesses, agencies, startups).
+// "What kind of organization?" (identifier org_type) if the form has it; otherwise a
+// church-sounding role or organization name. Everything that isn't a church uses the
+// startups lane (businesses, agencies, startups).
 function readIcp(responses: Record<string, CalResponse> | undefined): "startups" | "churches" {
   const orgType = valueText(responses?.org_type?.value).toLowerCase();
-  const role = valueText(responses?.role?.value).toLowerCase();
-  return orgType.includes("church") || role.includes("pastor") ? "churches" : "startups";
+  if (orgType) return orgType.includes("church") ? "churches" : "startups";
+  const signals = [
+    responses?.role?.value,
+    responses?.["Your-role"]?.value,
+    responses?.["Role-Title"]?.value,
+    responses?.company?.value,
+    responses?.organization?.value,
+    responses?.title?.value,
+  ]
+    .map((v) => valueText(v).toLowerCase())
+    .join(" ");
+  return /\b(pastor|church|ministr|parish|diocese|chapel)/.test(signals) ? "churches" : "startups";
 }
 
 function verifySignature(rawBody: string, signature: string | null, secret: string): boolean {
@@ -136,6 +151,7 @@ export async function POST(req: Request) {
     valueText(responses?.company?.value) ||
     valueText(responses?.organization?.value) ||
     valueText(responses?.churchName?.value) ||
+    (route.offer === "systems" ? valueText(responses?.title?.value) : "") ||
     undefined;
   const icp = route.icp === "from-answers" ? readIcp(responses) : route.icp;
   const offer = route.offer === "from-answers" ? readOffer(responses) : route.offer;
