@@ -19,6 +19,9 @@ push_blocked_note: >
   employment-history data for this contact looks recent/unsettled enough to trigger its
   own guard). Not pushed. Re-check next run - if the flag clears, push normally; if not,
   needs Ethan's call on whether to push anyway or verify the contact manually first.
+  2026-12-09: re-checked - add-to-sequence on the same contact_id still returns
+  skipped_contact_ids: {"contacts_with_job_change"}, unchanged from 2026-12-08. 2nd
+  consecutive identical result. Still not pushed - needs Ethan's call per above.
 ---
 
 ## research
