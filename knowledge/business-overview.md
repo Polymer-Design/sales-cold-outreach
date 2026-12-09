@@ -91,8 +91,10 @@ platform) needs a new build first - never pitch a monthly plan as a replacement 
 | First response | 3 business days | 2 business days | 1 business day |
 | Scope | Fixes, small edits, content updates | Care + new pages, landing pages, CMS work, small automations | Grow + design collateral, decks, brand work |
 
-- **Partner Plus** ($5,000/mo) is a "talk to us" option for bigger needs, not a standard plan
-  card. Fine to mention when a lead clearly needs more than Partner.
+- **Partner Plus** ($5,000/mo) is Partner with twice the capacity. It's being added to the
+  website as a standard option (Dec 2026); fine to mention when a lead clearly needs more
+  than Partner.
+- One plan covers both website work and AI & Systems work (Dec 2026) - the hours are shared.
 - Plans are sold on what's included - uptime monitoring, a monthly site report, priority
   slot access for future builds, integration fixes - not on hours. Churches: Planning
   Center + YouTube monitoring is included.
@@ -109,16 +111,16 @@ anything published.
 |---|---|
 | Extra page (Sprint or Core) | $750 |
 | Integration (Planning Center, YouTube, CRM, scheduling, etc.) | $1,500 each |
-| Priority start (optional, later) | about +15% |
+| Rush (any build, Foundations, AI & Systems Build or Tune-up) | +50% of the price, about half the timeline, only when there's room |
 
 Example: church Core + Planning Center + YouTube = about $9,500.
 
 ### One-off services
 
-- Process audit: $1,000, paid upfront. Credited toward an implementation project signed
-  within 30 days.
-- Scoped project (automation, API work, fixes): quoted, $1,500 minimum. Under $3,000 paid
-  upfront; $3,000+ split 50/50.
+- As of Dec 2026, any **first AI, automation or systems work** for a client goes through
+  Foundations (see AI & Systems below), not a process audit or a scoped automation project.
+- Scoped project (API work or fixes on a website we built or support): quoted, $1,500
+  minimum. Under $3,000 paid upfront; $3,000+ split 50/50.
 
 ### Which offer to lead with
 
@@ -146,8 +148,13 @@ with the same team.
 
 ### Other internal items
 
-- Monthly plan hour caps (Care about 3, Grow about 8, Partner 15, Partner Plus 30) and
-  15-minute time tracking
+- Monthly plan hour caps (Care about 3, Grow 6 as of Dec 2026, Partner 15, Partner Plus
+  30) and 15-minute time tracking
+- Rush rules: on monthly plans there's no fee, rushed requests count hours at 1.5x;
+  site-down issues are never charged extra. Max one rushed project at a time, never at
+  another client's expense; the client must turn feedback around in 1 business day; if
+  Polymer causes the slip, the rush fee is refunded.
+- AI-led Partner and Partner Plus plans have a 6-month minimum.
 - Market reference: freelancers $500-2k per site; small to mid agencies $5-10k for a
   one-pager and $15-40k for 5-8 pages over 8-12 weeks; bigger shops $50k+
 - Slot counts (Sprint 1 every 2 weeks, Core 1 every 4 weeks to start; Custom on its own
@@ -163,6 +170,53 @@ with the same team.
 
 - Whether builds with integrations still require an active Care plan after the 30-day
   launch support window (open item from the source doc, unconfirmed as of 2026-10-11).
+
+## AI & Systems (December 2026, approved by Ethan and Blair)
+
+**Use: call-prep briefs and intro calls.** Not cited in cold outreach emails until Ethan
+says the offer is part of outreach - outreach stays build-first for now.
+
+What it is: Polymer finds where a team's work breaks and builds the fix - automations,
+dashboards, knowledge bases, internal tools - using AI where it actually helps. Sold on
+outcomes, never on "AI" itself. Async-first: three live calls in Foundations, everything
+else on the client's schedule; on-site work is quoted with travel. No discounts - everyone
+pays the same fixed prices.
+
+**Foundations** - $4,000, 3 weeks, fixed price, 100% upfront. Required before any first AI
+or systems work, for new leads and existing website clients alike, however small the
+request. Includes: a 45-minute kickoff, a team context form (or short recorded video
+answers) instead of interviews, a one-week time log, AI use guidelines, team AI workspace
+setup, a voice kit, a prompt library, one 60-minute training for leaders and team, and the
+**Opportunity Map**: every fix ranked, with today's number, a target, its yearly dollar
+value and a fixed price, presented on a live call.
+
+**After Foundations**, the client picks: fixed-price Builds, a monthly plan to work through
+the map, or both.
+
+| Build | Price | Timeline | Payment |
+|---|---|---|---|
+| Standard | $3,000 | 2-3 weeks | 100% upfront |
+| Large | $6,000 | 3-5 weeks | 50% at kickoff / 50% at sign-off |
+| Custom | from $15,000 | quoted | own contract |
+| Tune-up (refreshed map, 2-4 new priced items) | $1,500 | 1 week | 100% upfront |
+| Extra training session | $750 | - | 100% upfront |
+
+- **Standard** = all true: one process start to finish, up to 3 connected tools, runs inside
+  tools they already have, doesn't store its own data or history, one type of user.
+- **Large** = any true: 4+ connected tools, a custom screen/app/dashboard, stores data or
+  history over time, different access for different roles. Over about 30 hours is Custom,
+  or split into smaller Builds.
+- Sizes and prices are set on the map before work starts. A Build ends at client sign-off;
+  no separate support period. Later fixes go through a monthly plan or 5-hour blocks.
+- Partner plans include one Tune-up a year. Returning within 18 months of their last
+  Foundations or Tune-up starts with a Tune-up; after that, Foundations again.
+- Four outcome categories to describe likely work: **Find** (answers in one place), **See**
+  (numbers at a glance), **Make** (on-brand content, faster), **Move** (admin that runs
+  itself).
+- Tool-agnostic: ChatGPT, Claude, Copilot, Gemini - whatever fits; the client's guidelines,
+  voice and prompts live in their own files.
+- Proof to mention on calls: Landmark Church's staff hub (one place for staff numbers,
+  answers, on-brand designs and approvals). Don't attach numbers to it in writing.
 
 ## What we sell to each ICP
 

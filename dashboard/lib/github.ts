@@ -11,6 +11,13 @@ export type CallBookedPayload = {
   appointment_time: string;
   org_name?: string;
   source?: string; // e.g. "cal.com webhook" or "dashboard manual form"
+  // What they booked about. "website" = the original website intro calls; "systems" =
+  // AI & Systems (Foundations-first); "both" / "unsure" when they picked that on the form.
+  // Optional so older callers (the dashboard's manual form) keep working as "website".
+  offer?: "website" | "systems" | "both" | "unsure";
+  // Every booking-form answer, flattened to "Question: answer" lines, so the brief can
+  // use them (where they're stuck, team size, tools, AI use today, timeline...).
+  answers?: string;
 };
 
 function authHeaders(token: string) {
@@ -34,6 +41,8 @@ export async function dispatchCallBooked(payload: CallBookedPayload, token: stri
         appointment_time: payload.appointment_time,
         org_name: payload.org_name ?? "",
         source: payload.source ?? "",
+        offer: payload.offer ?? "website",
+        answers: payload.answers ?? "",
       },
     }),
   });

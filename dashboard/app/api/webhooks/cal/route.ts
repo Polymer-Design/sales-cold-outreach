@@ -7,12 +7,65 @@ import { dispatchCallBooked } from "@/lib/github";
 // secret matching CAL_WEBHOOK_SECRET below. Cal.com signs the raw request body with
 // that secret (HMAC-SHA256, hex) in the x-cal-signature-256 header.
 //
-// Slug -> ICP is hardcoded to the two real event types (see config/system.yaml
+// Slug -> route is hardcoded to the real event types (see config/system.yaml
 // booking.links) rather than guessed from anything in the payload.
-const SLUG_TO_ICP: Record<string, "startups" | "churches"> = {
-  intro: "startups",
-  "church-website-intro-call": "churches",
+//
+// The two original website intros have a fixed ICP. The general intro call (Dec 2026,
+// the website's main CTA, Foundations-first) can be anyone, so its ICP and offer come
+// from two of its booking questions instead (see readIcp/readOffer below).
+type Route = { icp: "startups" | "churches" | "from-answers"; offer: "website" | "from-answers" };
+const SLUG_TO_ROUTE: Record<string, Route> = {
+  intro: { icp: "startups", offer: "website" },
+  "church-website-intro-call": { icp: "churches", offer: "website" },
+  "intro-call": { icp: "from-answers", offer: "from-answers" },
 };
+
+type CalResponse = { label?: string; value?: unknown };
+
+function valueText(value: unknown): string {
+  if (value == null) return "";
+  if (typeof value === "string") return value.trim();
+  if (Array.isArray(value)) return value.map(valueText).filter(Boolean).join(", ");
+  if (typeof value === "object") {
+    const v = value as Record<string, unknown>;
+    // Cal.com location answers look like { value: "...", optionValue: "..." }
+    return valueText(v.value ?? v.optionValue ?? "");
+  }
+  return String(value);
+}
+
+// Booking-form answers as "Question: answer" lines. Skips the built-ins the payload
+// already carries (name, email) and empty answers.
+function flattenAnswers(responses: Record<string, CalResponse> | undefined): string {
+  if (!responses) return "";
+  const skip = new Set(["name", "email", "guests", "location", "rescheduleReason"]);
+  return Object.entries(responses)
+    .filter(([key]) => !skip.has(key))
+    .map(([key, r]) => [r?.label || key, valueText(r?.value)] as const)
+    .filter(([, text]) => text.length > 0)
+    .map(([label, text]) => `${label}: ${text}`)
+    .join("\n");
+}
+
+// "What do you need help with?" (identifier help_with): Website / AI & systems / Both /
+// Not sure. Anything unreadable counts as "unsure" so the brief covers both sides.
+function readOffer(responses: Record<string, CalResponse> | undefined): "website" | "systems" | "both" | "unsure" {
+  const text = valueText(responses?.help_with?.value).toLowerCase();
+  if (!text) return "unsure";
+  if (text.includes("both")) return "both";
+  if (text.includes("not sure") || text.includes("unsure")) return "unsure";
+  if (text.includes("ai") || text.includes("system")) return "systems";
+  if (text.includes("web")) return "website";
+  return "unsure";
+}
+
+// "What kind of organization?" (identifier org_type), falling back to a pastor role.
+// Everything that isn't a church uses the startups lane (businesses, agencies, startups).
+function readIcp(responses: Record<string, CalResponse> | undefined): "startups" | "churches" {
+  const orgType = valueText(responses?.org_type?.value).toLowerCase();
+  const role = valueText(responses?.role?.value).toLowerCase();
+  return orgType.includes("church") || role.includes("pastor") ? "churches" : "startups";
+}
 
 function verifySignature(rawBody: string, signature: string | null, secret: string): boolean {
   if (!signature) return false;
@@ -62,8 +115,8 @@ export async function POST(req: Request) {
   const slug =
     (payload.type as string | undefined) ??
     ((payload.eventType as Record<string, unknown> | undefined)?.slug as string | undefined);
-  const icp = slug ? SLUG_TO_ICP[slug] : undefined;
-  if (!icp) {
+  const route = slug ? SLUG_TO_ROUTE[slug] : undefined;
+  if (!route) {
     console.error(`Cal.com webhook: unrecognized event-type slug "${slug}" - not dispatching.`);
     return NextResponse.json({ error: `Unrecognized event type: ${slug}` }, { status: 400 });
   }
@@ -78,9 +131,15 @@ export async function POST(req: Request) {
 
   // Best-effort org name from a custom booking question, if one exists on this event
   // type - not all of them have one, so this is allowed to come up empty.
-  const responses = payload.responses as Record<string, { value?: string }> | undefined;
+  const responses = payload.responses as Record<string, CalResponse> | undefined;
   const orgName =
-    responses?.company?.value ?? responses?.organization?.value ?? responses?.churchName?.value;
+    valueText(responses?.company?.value) ||
+    valueText(responses?.organization?.value) ||
+    valueText(responses?.churchName?.value) ||
+    undefined;
+  const icp = route.icp === "from-answers" ? readIcp(responses) : route.icp;
+  const offer = route.offer === "from-answers" ? readOffer(responses) : route.offer;
+  const answers = flattenAnswers(responses);
 
   try {
     await dispatchCallBooked(
@@ -90,6 +149,8 @@ export async function POST(req: Request) {
         icp,
         appointment_time: startTime,
         org_name: orgName,
+        offer,
+        answers,
         source: `cal.com webhook${extractUtmSource(payload) ? ` (${extractUtmSource(payload)})` : ""}`,
       },
       token
