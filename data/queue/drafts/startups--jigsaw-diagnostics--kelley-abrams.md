@@ -65,12 +65,11 @@ subject: one last note
 body: |
   Hey Kelley,
 
-  If keeping Jigsaw's site current isn't a priority right now, no worries.
+  Your footer still says 2025.
 
-  If it is, Grow is $1,000/month with a team already set up on your Webflow site, no
-  rebuild needed.
+  I can record a quick 5-minute Loom of your homepage with what I'd fix first. Free, no call needed.
 
-  Open to chatting this week?
+  Worth sending?
 
   Ethan
 

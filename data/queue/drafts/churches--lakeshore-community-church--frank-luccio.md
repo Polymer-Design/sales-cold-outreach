@@ -69,11 +69,11 @@ subject: last note, lakeshore
 body: |
   Hey Frank,
 
-  Last one from me.
+  Your page title still says "TEST."
 
-  If the site's in good shape, no worries at all.
+  If it's useful, I'll put together a free one-page punch list of quick fixes. Or a 5-minute Loom walkthrough if you'd rather watch.
 
-  If it's not, happy to grab 15 minutes whenever works.
+  Should I send one over?
 
   God Bless,
   Ethan

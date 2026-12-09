@@ -65,9 +65,11 @@ subject: closing the loop, Jason
 body: |
   Hey Jason,
 
-  Haven't heard back, so I'll assume the site's not the priority right now, totally fair.
+  Still thinking about the site keeping pace with Sandboxes going into public beta.
 
-  If that changes, I'm around, even just for a 15-minute scope conversation.
+  Happy to record a free 5-minute Loom walking through your homepage, or send a one-page punch list. Either one's yours to keep.
+
+  Want one?
 
   Ethan
 

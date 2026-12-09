@@ -62,11 +62,11 @@ subject: last note, simantic
 body: |
   Hey Ahnaf,
 
-  Last note from me.
+  Still thinking about the Pyrite page reading like a placeholder next to what Simantic Bot already does.
 
-  If Pyrite's site isn't a priority yet, no worries at all.
+  If it's useful, I'll put together a free one-page punch list of quick fixes. Or a 5-minute Loom walkthrough if you'd rather watch.
 
-  If it is, happy to show you what we did for Fispoke and see if it fits Simantic. 15 minutes, your call.
+  Should I send one over?
 
   Ethan
 

@@ -64,8 +64,10 @@ subject: last one from me
 body: |
   Hey Sean,
 
-  Last one from me. If the site's not the priority right after a raise like that, no worries at all.
+  Still thinking about Naive's site keeping up with 30,000+ developers.
 
-  If it is, happy to show you what we did for Fispoke and see if it fits Naive. 15 minutes, your call.
+  Happy to record a free 5-minute Loom walking through your homepage, or send a one-page punch list. Either one's yours to keep.
+
+  Want one?
 
   Ethan

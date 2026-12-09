@@ -67,13 +67,11 @@ subject: one last note
 body: |
   Hey Evan,
 
-  If cleaning up Action Church's site isn't a priority right now, no worries at all.
+  The homepage banner still reads "Christmas IsBetter together."
 
-  If it is, we'd tie it to the Planning Center setup already running across all five
-  campuses, so the small stuff, like a missing space in a Christmas banner, doesn't make
-  it live.
+  Happy to record a free 5-minute Loom walking through your homepage, or send a one-page punch list. Either one's yours to keep.
 
-  Open to chatting if the timing's right?
+  Want one?
 
   God Bless,
   Ethan

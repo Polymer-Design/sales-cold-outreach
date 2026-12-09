@@ -68,9 +68,11 @@ subject: last note from me
 body: |
   Hey Matthew,
 
-  Last note from me. If the site's not top of mind right now, no worries at all.
+  Still thinking about Horizon's Squarespace site running three livestreams a week.
 
-  If it is, happy to walk through the Landmark numbers and see if the same approach fits Horizon. 15 minutes, your call.
+  Happy to record a free 5-minute Loom walking through your homepage, or send a one-page punch list. Either one's yours to keep.
+
+  Want one?
 
   God Bless,
   Ethan

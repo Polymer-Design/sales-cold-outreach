@@ -61,10 +61,11 @@ subject: no pressure, Matt
 body: |
   Hey Matt,
 
-  If the current site's keeping pace with what you're shipping, no worries at all.
+  Still thinking about Oscar's launch and whether the site moves as fast as the product.
 
-  If it isn't, happy to talk through Core and what a rebuild would look like, even for 15
-  minutes.
+  I can record a quick 5-minute Loom of your homepage with what I'd fix first. Free, no call needed.
+
+  Worth sending?
 
   Ethan
 

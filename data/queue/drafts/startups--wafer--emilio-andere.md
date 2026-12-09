@@ -57,9 +57,11 @@ subject: last note from me
 body: |
   Hey Emilio,
 
-  Last note from me. If the site's not a priority right now, no worries at all.
+  Still thinking about Wafer's site after the $40M Series A.
 
-  If it is, happy to show you what we did for Fispoke and see if it fits Wafer. 15 minutes, your call.
+  I can record a quick 5-minute Loom of your homepage with what I'd fix first. Free, no call needed.
+
+  Worth sending?
 
   Ethan
 

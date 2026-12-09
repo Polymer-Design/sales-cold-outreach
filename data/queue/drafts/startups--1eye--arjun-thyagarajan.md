@@ -61,10 +61,11 @@ subject: closing the loop, Arjun
 body: |
   Hey Arjun,
 
-  Haven't heard back, so I'll assume the site's not the priority with an all-engineers
-  team focused on the product, which is fair.
+  Still thinking about who's updating 1eye's site on an all-engineers team.
 
-  If that changes, I'm around, even for 15 minutes.
+  If it's useful, I'll put together a free one-page punch list of quick fixes. Or a 5-minute Loom walkthrough if you'd rather watch.
+
+  Should I send one over?
 
   Ethan
 

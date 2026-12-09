@@ -58,9 +58,11 @@ subject: no pressure, Gregor
 body: |
   Hey Gregor,
 
-  If the site's keeping up fine on its own, no worries at all.
+  Still thinking about Ramona's site keeping pace after the $25M Series A.
 
-  If it's starting to lag behind everything else moving fast post-raise, happy to talk through Grow, even for 15 minutes.
+  Happy to record a free 5-minute Loom walking through your homepage, or send a one-page punch list. Either one's yours to keep.
+
+  Want one?
 
   Ethan
 

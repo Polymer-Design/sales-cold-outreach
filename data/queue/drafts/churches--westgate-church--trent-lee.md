@@ -69,12 +69,11 @@ subject: one last note
 body: |
   Hey Trent,
 
-  If a refresh of WestGate's site isn't a priority right now, no worries at all.
+  Still thinking about that cart icon in WestGate's header.
 
-  If it is, we'd build it around what you're already running on Church Center across all
-  three campuses, down to details like image labels and leftover template elements.
+  If it's useful, I'll put together a free one-page punch list of quick fixes. Or a 5-minute Loom walkthrough if you'd rather watch.
 
-  Open to chatting if the timing's right?
+  Should I send one over?
 
   God Bless,
   Ethan

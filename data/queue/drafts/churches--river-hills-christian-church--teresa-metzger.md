@@ -53,9 +53,11 @@ subject: last note from me
 body: |
   Hey Teresa,
 
-  Last note from me. If this isn't a priority right now, no worries at all.
+  Still thinking about River Hills' WordPress site not connecting to Church Center.
 
-  If it is, happy to show you the Landmark numbers and see if the same move fits River Hills. 15 minutes, your call.
+  If it's useful, I'll put together a free one-page punch list of quick fixes. Or a 5-minute Loom walkthrough if you'd rather watch.
+
+  Should I send one over?
 
   God Bless,
   Ethan

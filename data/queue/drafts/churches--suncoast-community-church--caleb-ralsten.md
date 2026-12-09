@@ -67,9 +67,11 @@ subject: last note from me
 body: |
   Hey Caleb,
 
-  Last note from me, especially with the season in full swing. If the site's not a priority right now, totally fine.
+  Still thinking about Suncoast's site going into four Christmas Eve services.
 
-  If it is, happy to show you the Landmark numbers once things settle down. 15 minutes, your call.
+  I can record a quick 5-minute Loom of your homepage with what I'd fix first. Free, no call needed.
+
+  Worth sending?
 
   God Bless,
   Ethan

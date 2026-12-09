@@ -69,11 +69,11 @@ subject: last note, life fellowship
 body: |
   Hey Trent,
 
-  Last one from me.
+  Still thinking about Christmas services at McKinney and Anna riding on one site.
 
-  If both campuses are covered through the holidays, no worries at all.
+  Happy to record a free 5-minute Loom walking through your homepage, or send a one-page punch list. Either one's yours to keep.
 
-  If not, happy to grab 15 minutes whenever works.
+  Want one?
 
   God Bless,
   Ethan

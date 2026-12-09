@@ -69,11 +69,11 @@ subject: last note, bayside
 body: |
   Hey Aimee,
 
-  Last one from me.
+  Your footer still says 2022.
 
-  If the site's staying current on its own, no worries at all.
+  I can record a quick 5-minute Loom of your homepage with what I'd fix first. Free, no call needed.
 
-  If it's not, happy to grab 15 minutes whenever works.
+  Worth sending?
 
   God Bless,
   Ethan

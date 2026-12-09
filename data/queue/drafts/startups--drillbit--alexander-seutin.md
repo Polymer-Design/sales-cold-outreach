@@ -63,9 +63,11 @@ subject: last note from me
 body: |
   Hey Alexander,
 
-  Last note from me. If the site's in good shape as is, no worries at all.
+  Still thinking about who keeps Drillbit's Webflow site moving now that the team's settled in.
 
-  If a dedicated team keeping it current sounds useful, happy to walk through Grow, even for 15 minutes.
+  If it's useful, I'll put together a free one-page punch list of quick fixes. Or a 5-minute Loom walkthrough if you'd rather watch.
+
+  Should I send one over?
 
   Ethan
 

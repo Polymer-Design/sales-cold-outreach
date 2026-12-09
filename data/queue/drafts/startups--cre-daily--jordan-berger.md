@@ -66,12 +66,11 @@ subject: one last note
 body: |
   Hey Jordan,
 
-  If CRE Daily's site isn't a priority right now, no worries.
+  Still thinking about that careers page listing three open roles, then saying there are none.
 
-  If it is, we build around how a small, fast-moving team actually publishes, so the small
-  stuff, like a careers page that contradicts itself, doesn't sit there.
+  Happy to record a free 5-minute Loom walking through your homepage, or send a one-page punch list. Either one's yours to keep.
 
-  Worth a quick chat this week?
+  Want one?
 
   Ethan
 

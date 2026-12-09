@@ -61,8 +61,10 @@ subject: last note from me
 body: |
   Hey Dharini,
 
-  Last note from me. If the site's not a priority right now, no worries at all.
+  Still thinking about The Bioforge's site keeping up with 125% headcount growth.
 
-  If it is, happy to show you what we did for Fispoke and see if it fits The Bioforge. 15 minutes, your call.
+  Happy to record a free 5-minute Loom walking through your homepage, or send a one-page punch list. Either one's yours to keep.
+
+  Want one?
 
   Ethan

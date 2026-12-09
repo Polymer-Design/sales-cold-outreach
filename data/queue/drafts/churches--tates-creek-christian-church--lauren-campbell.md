@@ -66,9 +66,11 @@ subject: last note from me
 body: |
   Hey Lauren,
 
-  Last note from me. If this isn't a priority right now, no worries at all.
+  Still thinking about one homepage speaking to both the 9:30 and 11:00 services.
 
-  If it is, happy to show you the Landmark numbers and see if the same move fits Tates Creek. 15 minutes, your call.
+  If it's useful, I'll put together a free one-page punch list of quick fixes. Or a 5-minute Loom walkthrough if you'd rather watch.
+
+  Should I send one over?
 
   God Bless,
   Ethan

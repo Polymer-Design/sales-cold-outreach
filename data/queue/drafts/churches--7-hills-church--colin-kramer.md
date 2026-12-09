@@ -68,11 +68,11 @@ subject: last note, 7 hills
 body: |
   Hey Colin,
 
-  Last note from me.
+  Your footer still says 2024, and the Watch Live countdown is stuck at zero.
 
-  If the footer date and the Florence times aren't a priority right now, no worries at all.
+  I can record a quick 5-minute Loom of your homepage with what I'd fix first. Free, no call needed.
 
-  If they are, happy to talk through Care whenever works, even 15 minutes.
+  Worth sending?
 
   God Bless,
   Ethan

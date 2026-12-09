@@ -53,9 +53,11 @@ subject: last note from me
 body: |
   Hey Pedro,
 
-  Last note from me. If this isn't a priority right now, no worries at all.
+  Still thinking about Oaks' website not matching the app.
 
-  If it is, happy to show you the Landmark numbers and see if the same move fits Oaks. 15 minutes, your call.
+  I can record a quick 5-minute Loom of your homepage with what I'd fix first. Free, no call needed.
+
+  Worth sending?
 
   God Bless,
   Ethan

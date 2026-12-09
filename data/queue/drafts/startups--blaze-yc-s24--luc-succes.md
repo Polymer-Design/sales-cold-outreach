@@ -62,8 +62,10 @@ subject: last note from me
 body: |
   Hey Luc,
 
-  Last note from me. If the site's not a priority right now, no worries at all.
+  Still thinking about Blaze's site keeping pace with a team that's grown fivefold.
 
-  If it is, happy to show you what we did for Fispoke and see if it fits Blaze. 15 minutes, your call.
+  If it's useful, I'll put together a free one-page punch list of quick fixes. Or a 5-minute Loom walkthrough if you'd rather watch.
+
+  Should I send one over?
 
   Ethan

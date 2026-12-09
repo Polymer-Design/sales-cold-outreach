@@ -67,12 +67,11 @@ subject: one last note
 body: |
   Hey Michelle,
 
-  If refreshing Midtown's site isn't a priority right now, no worries at all.
+  Your footer still says 2015.
 
-  If it is, we'd tie it to the Planning Center setup you've already got across all three
-  locations, so it doesn't sit for another decade.
+  I can record a quick 5-minute Loom of your homepage with what I'd fix first. Free, no call needed.
 
-  Open to chatting if the timing's right?
+  Worth sending?
 
   God Bless,
   Ethan

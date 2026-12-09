@@ -65,9 +65,11 @@ subject: last note from me
 body: |
   Hey Kazutomo,
 
-  Last note from me. If this isn't a priority right now, no worries at all.
+  Still thinking about Church Center only handling event registration.
 
-  If it is, happy to show you the Landmark numbers and see if the same move fits Every Nation. 15 minutes, your call.
+  I can record a quick 5-minute Loom of your homepage with what I'd fix first. Free, no call needed.
+
+  Worth sending?
 
   God Bless,
   Ethan

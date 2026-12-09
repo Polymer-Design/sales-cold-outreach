@@ -53,9 +53,11 @@ subject: last note from me
 body: |
   Hey Mallory,
 
-  Last note from me. If this isn't a priority right now, no worries at all.
+  Still thinking about Generations' website not matching the app.
 
-  If it is, happy to show you the Landmark numbers and see if the same move fits Generations. 15 minutes, your call.
+  Happy to record a free 5-minute Loom walking through your homepage, or send a one-page punch list. Either one's yours to keep.
+
+  Want one?
 
   God Bless,
   Ethan

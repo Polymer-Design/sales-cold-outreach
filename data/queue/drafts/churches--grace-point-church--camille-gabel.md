@@ -65,9 +65,11 @@ subject: last note from me
 body: |
   Hey Camille,
 
-  Last note from me. If the site's not a priority right now, no worries at all.
+  Still thinking about Grace Point's menu rendering twice.
 
-  If it is, happy to show you the Landmark numbers and see if the same fix fits Grace Point. 15 minutes, your call.
+  Happy to record a free 5-minute Loom walking through your homepage, or send a one-page punch list. Either one's yours to keep.
+
+  Want one?
 
   God Bless,
   Ethan

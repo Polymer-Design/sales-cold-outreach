@@ -70,12 +70,11 @@ subject: last note, hdc
 body: |
   Hey Terrance,
 
-  Last note from me.
+  Still thinking about the "Lorem ipsum" text on HDC's homepage.
 
-  If the Lorem ipsum text and the broken form aren't a priority right now, no worries at
-  all.
+  If it's useful, I'll put together a free one-page punch list of quick fixes. Or a 5-minute Loom walkthrough if you'd rather watch.
 
-  If they are, happy to talk through Care whenever works, even 15 minutes.
+  Should I send one over?
 
   God Bless,
   Ethan

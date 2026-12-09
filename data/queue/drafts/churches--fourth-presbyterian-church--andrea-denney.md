@@ -68,9 +68,11 @@ subject: last note from me
 body: |
   Hey Andrea,
 
-  Last note from me. If this isn't a priority right now, no worries at all.
+  Still thinking about people bouncing between Church Center and the main site.
 
-  If it is, happy to show you what the Church Center integration did for Landmark Church. 15 minutes, your call.
+  If it's useful, I'll put together a free one-page punch list of quick fixes. Or a 5-minute Loom walkthrough if you'd rather watch.
+
+  Should I send one over?
 
   God Bless,
   Ethan

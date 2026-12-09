@@ -69,11 +69,11 @@ subject: last note, st. andrew's
 body: |
   Hey Kurt,
 
-  Last one from me.
+  Still thinking about the site carrying the Future in Focus campaign.
 
-  If the campaign and the holiday season have the site covered, no worries at all.
+  I can record a quick 5-minute Loom of your homepage with what I'd fix first. Free, no call needed.
 
-  If not, happy to grab 15 minutes whenever works.
+  Worth sending?
 
   God Bless,
   Ethan

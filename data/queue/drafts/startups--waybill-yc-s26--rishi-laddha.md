@@ -70,11 +70,11 @@ subject: last note, waybill
 body: |
   Hey Rishi,
 
-  Last one from me.
+  Still thinking about how much trust Waybill's site has to earn coming out of YC S26.
 
-  If the site's not a priority this year, no worries at all.
+  If it's useful, I'll put together a free one-page punch list of quick fixes. Or a 5-minute Loom walkthrough if you'd rather watch.
 
-  If it is, happy to show you what we did for Fispoke and see if it fits Waybill. 15 minutes, your call.
+  Should I send one over?
 
   Ethan
 

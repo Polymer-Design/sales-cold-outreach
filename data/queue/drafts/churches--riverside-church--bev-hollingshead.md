@@ -70,12 +70,11 @@ subject: last note, riverside
 body: |
   Hey Bev,
 
-  Last one from me.
+  Still thinking about Riverside's events, app, and site living in three different places.
 
-  If Church Center, the app, and the site all working separately is fine for your team,
-  no worries at all.
+  Happy to record a free 5-minute Loom walking through your homepage, or send a one-page punch list. Either one's yours to keep.
 
-  If you'd rather it all lived in one place, happy to grab 15 minutes.
+  Want one?
 
   God Bless,
   Ethan

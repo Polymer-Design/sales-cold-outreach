@@ -56,9 +56,11 @@ subject: last note on this
 body: |
   Hey Brendan,
 
-  Last note on this one. If the site's not top of mind right now, no worries at all.
+  Still thinking about the newsletter form showing "Oops! Something went wrong."
 
-  If it is, happy to walk through what an ongoing plan looks like for a church already on Webflow. 15 minutes, no pressure.
+  I can record a quick 5-minute Loom of your homepage with what I'd fix first. Free, no call needed.
+
+  Worth sending?
 
   God Bless,
   Ethan

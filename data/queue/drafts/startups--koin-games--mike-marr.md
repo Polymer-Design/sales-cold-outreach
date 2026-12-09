@@ -68,12 +68,11 @@ subject: one last note
 body: |
   Hey Mike,
 
-  If Koin Games' site isn't a priority right now, no worries.
+  Still thinking about Koin's hiring running entirely through an outside ArtStation board.
 
-  If it is, we build around what a team's actually shipped, Sierra and Microsoft pedigree
-  included, not just a generic product page.
+  If it's useful, I'll put together a free one-page punch list of quick fixes. Or a 5-minute Loom walkthrough if you'd rather watch.
 
-  Worth a quick chat this week?
+  Should I send one over?
 
   Ethan
 

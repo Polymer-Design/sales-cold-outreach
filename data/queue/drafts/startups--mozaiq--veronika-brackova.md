@@ -73,9 +73,11 @@ subject: no pressure, Veronika
 body: |
   Hey Veronika,
 
-  If the current site's making the case fine, no worries at all.
+  Still thinking about Mozaiq's own site being the first piece of work prospects judge.
 
-  If it's not quite carrying that weight yet, happy to talk through Core, even for 15 minutes.
+  I can record a quick 5-minute Loom of your homepage with what I'd fix first. Free, no call needed.
+
+  Worth sending?
 
   Ethan
 

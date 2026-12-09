@@ -73,11 +73,11 @@ subject: last one, flamingo
 body: |
   Hey Michael,
 
-  Last one from me.
+  Still thinking about Flamingo's site, with a $4.5M seed in and the Miami team about to grow.
 
-  If the site's already keeping up with the growth, no worries at all.
+  Happy to record a free 5-minute Loom walking through your homepage, or send a one-page punch list. Either one's yours to keep.
 
-  If not, happy to talk through Core whenever works, even just 15 minutes.
+  Want one?
 
   Ethan
 

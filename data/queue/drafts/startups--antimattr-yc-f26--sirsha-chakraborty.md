@@ -55,9 +55,11 @@ subject: no pressure, Sirsha
 body: |
   Hey Sirsha,
 
-  If the current site's carrying the Q4 unveil fine, no worries at all.
+  Still thinking about Mnemosyne's early-access page before the unveil.
 
-  If it's not quite ready for the attention a launch brings, happy to talk through Core, even for 15 minutes.
+  If it's useful, I'll put together a free one-page punch list of quick fixes. Or a 5-minute Loom walkthrough if you'd rather watch.
+
+  Should I send one over?
 
   Ethan
 

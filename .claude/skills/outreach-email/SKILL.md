@@ -100,9 +100,9 @@ business overview and nothing more.
 
 **Rotate proof (Ethan, 2026-12-09).** Never use the same proof point in two emails of one
 sequence. By prospect type:
-- Churches: Landmark Church, in one email only. For a second proof point, use a church
-  client site from `knowledge/pagespeed-benchmark.md` (Coastal Community Church,
-  coastalcc.org), citing only what that file shows (load time, scores).
+- Churches: Landmark Church, in one email only. For a second proof point, use the church
+  client site in `knowledge/pagespeed-benchmark.md` (coastalcc.org; refer to it by its
+  domain, the file doesn't name it), citing only what that file shows (load time, scores).
 - Startups, tech, creative: Fispoke (CMS rebuild, the team publishes without code).
 - Other businesses: Coastal, Sounder Benefits, SocialScience - from the PageSpeed benchmark,
   citing only its numbers (e.g. "the site we built for SocialScience loads in 0.9s").

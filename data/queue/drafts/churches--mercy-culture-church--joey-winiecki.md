@@ -68,11 +68,11 @@ subject: last note, mercy culture
 body: |
   Hey Joey,
 
-  Last one from me.
+  Still thinking about the $5M building campaign and 8 campuses sharing one homepage.
 
-  If the current site's keeping up with 8 campuses and the D.C. build, no worries at all.
+  Happy to record a free 5-minute Loom walking through your homepage, or send a one-page punch list. Either one's yours to keep.
 
-  If not, happy to grab 15 minutes whenever works.
+  Want one?
 
   God Bless,
   Ethan

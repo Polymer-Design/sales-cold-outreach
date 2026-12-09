@@ -70,11 +70,11 @@ subject: last note, sponge
 body: |
   Hey Eric,
 
-  Last note from me.
+  Still thinking about how Patchy's Salesforce, Oracle, DealHub and Conga integrations show up on the site.
 
-  If the site's not a priority right now, no worries at all.
+  I can record a quick 5-minute Loom of your homepage with what I'd fix first. Free, no call needed.
 
-  If it is, happy to show you what we did for Fispoke and see if it fits Sponge. 15 minutes, your call.
+  Worth sending?
 
   Ethan
 
