@@ -64,6 +64,29 @@ def enrolled(seq_id: str) -> list[dict]:
         page += 1
 
 
+def junk_name(c: dict) -> str:
+    """Names that would read wrong in a {{first_name}}/{{last_name}} merge or a To: line."""
+    first, last = (c.get("first_name") or "").strip(), (c.get("last_name") or "").strip()
+    local = (c.get("email") or "").split("@")[0].lower()
+    if not first:
+        return "no first name"
+    for part, label in ((first, "first"), (last, "last")):
+        if not part:
+            continue
+        letters = re.sub(r"[^A-Za-z]", "", part)
+        if len(letters) <= 1:
+            return f"{label} name is an initial"
+        if 2 <= len(letters) <= 4 and not re.search(r"[aeiouyAEIOUY]", letters):
+            return f"{label} name has no vowels"
+        if part.isupper() and len(letters) > 3:
+            return f"{label} name is all caps"
+    # The email often has the real surname: dustin.sachs@ vs a last name of "Dcs".
+    m = re.match(r"([a-z]+)[._-]([a-z]{3,})$", local)
+    if m and last and m.group(1) == first.lower() and m.group(2) != last.lower():
+        return f"email says {m.group(2).title()}"
+    return ""
+
+
 def broken_first(tf: dict, ids: dict) -> bool:
     s1 = tf.get(ids["cold_email_1_subject"]) or ""
     b1 = (tf.get(ids["cold_email_1_body"]) or "").strip()
@@ -84,7 +107,8 @@ def main() -> None:
     seqs = {v["sequence_id"]: k for k, v in domains.items() if isinstance(v, dict) and v.get("sequence_id")}
     drafts = draft_index()
     report = {"applied": args.apply, "fixed": [], "reordered": [], "finished_broken": [],
-              "no_draft": [], "bad_draft": [], "errors": []}
+              "no_draft": [], "bad_draft": [], "errors": [], "junk_names": [], "field_problems": [],
+              "active": []}
 
     for seq_id, icp in seqs.items():
         for c in enrolled(seq_id):
@@ -94,6 +118,19 @@ def main() -> None:
                    "icp": icp, "status": st.get("status"), "step": st.get("current_step_position")}
             tf = c.get("typed_custom_fields") or {}
             was_broken = broken_first(tf, ids)
+            junk = junk_name(c)
+            if junk:
+                report["junk_names"].append({**who, "first": c.get("first_name"),
+                                             "last": c.get("last_name"), "email": c.get("email"),
+                                             "why": junk})
+            if st.get("status") == "active":
+                bad = [k for k, fid in ids.items() if fid in tf and ("{{" in (tf[fid] or "")
+                       or df.MARKUP.search(tf[fid] or "") or "<br>" in (tf[fid] or ""))]
+                if bad:
+                    report["field_problems"].append({**who, "fields": bad})
+            if st.get("status") == "active":
+                report["active"].append({**who, "added": st.get("added_at"),
+                                         "mailbox": st.get("send_email_from_email_address")})
             if st.get("status") != "active":
                 if was_broken:
                     report["finished_broken"].append(who)

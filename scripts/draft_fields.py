@@ -76,7 +76,7 @@ def check(emails: dict) -> list[str]:
             errs.append(f"email_{n} subject isn't a single short line: {subject[:60]!r}")
         if not body.startswith(GREETINGS):
             errs.append(f"email_{n} body doesn't open with a greeting: {body[:40]!r}")
-        if MARKUP.search(body) or "<br>" in body:
+        if MARKUP.search(body) or "<br>" in body or "{{" in body or "{{" in subject:
             errs.append(f"email_{n} body contains draft markup")
     if len(set(bodies)) < 3:
         errs.append("two emails have the same body")
