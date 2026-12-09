@@ -113,6 +113,12 @@ anything published.
 
 Example: church Core + Planning Center + YouTube = about $9,500.
 
+### Free offers (approved by Ethan 2026-12-09, citable)
+
+- A free 5-minute Loom audit of a prospect's homepage, or a free one-page punch list of
+  fixes. Offered in the closing email of a sequence as the low-commitment alternative to a
+  call.
+
 ### One-off services
 
 - Process audit: $1,000, paid upfront. Credited toward an implementation project signed

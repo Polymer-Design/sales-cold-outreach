@@ -98,6 +98,15 @@ From `knowledge/case-studies/` (status: approved, icp_fit matches) plus
 impressive. If no approved case study fits, use a plain capability statement from the
 business overview and nothing more.
 
+**Rotate proof (Ethan, 2026-12-09).** Never use the same proof point in two emails of one
+sequence. By prospect type:
+- Churches: Landmark Church, in one email only. For a second proof point, use a church
+  client site from `knowledge/pagespeed-benchmark.md` (Coastal Community Church,
+  coastalcc.org), citing only what that file shows (load time, scores).
+- Startups, tech, creative: Fispoke (CMS rebuild, the team publishes without code).
+- Other businesses: Coastal, Sounder Benefits, SocialScience - from the PageSpeed benchmark,
+  citing only its numbers (e.g. "the site we built for SocialScience loads in 0.9s").
+
 ## Step 3 — Write the sequence
 
 Read `knowledge/voice-and-tone.md` first, every time. Then read `config/playbook.yaml`
@@ -151,9 +160,22 @@ by stage and ICP" - startups get plain "Ethan", churches get "God Bless," then "
 
 **Email 2** (day +3): new angle, not a "just bumping this". Reference a different research
 fact or a different proof point. 40-80 words. Sent as a reply in the same thread.
-**Email 3** (day +7): the closer. Shortest of the three. Give them an easy out and one final
-reason. 30-60 words. "If the site's not a priority this year, no worries. If it is..." energy,
-in Ethan's phrasing, not that literal template.
+**Email 3** (day +7): the closer. Three or four short sentences. Bring back the specific
+flaw or observation from email 1 (e.g. "the footer still says 2024"), then offer something
+small and concrete instead of a call: a free 5-minute Loom audit of their homepage, or a
+one-page punch list. No "if the site's fine, no worries" opener and no tier pitch - that
+pattern read as a template in every inbox (Ethan, 2026-12-09). Example:
+
+  Hey Sam,
+
+  Still thinking about that empty "Optimal Facility Locations" section.
+
+  Happy to record a free 5-minute Loom walking through your homepage, or send a one-page
+  punch list. Either one's yours to keep.
+
+  Want one?
+
+  Ethan
 
 ## Step 4 — Queue for fact-check
 
