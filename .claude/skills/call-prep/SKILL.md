@@ -60,7 +60,10 @@ What changes, step by step:
   website conversation could come later" - don't lead with it. Skip `sitemap_scope.py`
   unless `offer` is `both`.
 - **Step 4 (recommendation):** recommend **Foundations**, or **Implementation** if the
-  booking answers already name specific things they want built, then sketch what their map would
+  booking answers already name specific things they want built (the "What are you
+  interested in?" answer is the first place to look: automation, dashboards or an internal
+  tool lean Implementation; "getting set up with AI" or "not sure" lean Foundations), then
+  sketch what their map would
   probably contain - 2 to 4 likely items, each tagged with one of the four categories and
   a likely size, so Ethan can talk concretely:
   - **Find** - answers and knowledge in one shared place (knowledge base, client brain)
@@ -71,14 +74,16 @@ What changes, step by step:
   Large), and say "likely" - the real sizes and prices are set in Foundations, not here.
   If `offer` is `both`, give the website recommendation from the normal Step 4 as well, and
   say which should come first and why (usually: whichever problem is costing them most).
-- **Step 4b (the call):** same 20-minute shape, different questions:
-  1. 0-2 min - Intros, confirm what they want to cover.
-  2. 2-8 min - Where they're stuck: what eats the team's time, what breaks, what lives in
+- **Step 4b (the call):** the AI & Systems intro is **30 minutes** (the website intro stays
+  20), with this shape:
+  1. 0-3 min - Intros, confirm what they want to cover.
+  2. 3-12 min - Where they're stuck: what eats the team's time, what breaks, what lives in
      one person's head.
-  3. 8-13 min - How they work today: team and roles, tools, how they use AI now, any
+  3. 12-19 min - How they work today: team and roles, tools, how they use AI now, any
      data they're careful with (member, donor, client, health, financial).
-  4. 13-17 min - What good looks like in six months, who decides, timing.
-  5. 17-20 min - Ethan plays back the 2-3 problems he heard and names the fit:
+  4. 19-24 min - What good looks like in six months, what they said they're interested in
+     on the booking form, who decides, timing.
+  5. 24-30 min - Ethan plays back the 2-3 problems he heard and names the fit:
      Foundations (from $2,500, 3 weeks) if they want to get set up and see the map first,
      or Implementation ($7,500, about 7 weeks) if they're ready to build. Either way it
      starts with a priced map, so nothing gets built on a guess. If the website came up,
@@ -301,7 +306,7 @@ test data, to `data/call-prep/_test/{date}--{name-slug}.md` instead (see Step 1)
 {3 bullets: who they are in one line, the one site fact that matters most, the tier you'd
 walk in with}
 
-## Call plan (20 min)
+## Call plan ({20 min for website calls, 30 min for AI & Systems calls})
 {the five-part agenda from Step 4b, with time boxes}
 
 ## Questions to ask

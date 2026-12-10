@@ -18,8 +18,9 @@ const SLUG_TO_ROUTE: Record<string, Route> = {
   intro: { icp: "startups", offer: "website" },
   "church-website-intro-call": { icp: "churches", offer: "website" },
   "intro-call": { icp: "from-answers", offer: "from-answers" },
-  // AI & Systems intro (Dec 2026). Always the systems offer; church vs business comes
-  // from the answers. Its form uses Cal.com's built-in "title" field relabeled as
+  // AI & Systems intro (Dec 2026). The systems offer, upgraded to "both" when "What are
+  // you interested in?" includes a website option (see systemsOffer). Church vs business
+  // comes from the answers. Its form uses Cal.com's built-in "title" field relabeled as
   // Organization Name and "notes" relabeled as "Where does your team feel stuck".
   "ai-systems-intro-call": { icp: "from-answers", offer: "systems" },
 };
@@ -61,6 +62,18 @@ function readOffer(responses: Record<string, CalResponse> | undefined): "website
   if (text.includes("ai") || text.includes("system")) return "systems";
   if (text.includes("web")) return "website";
   return "unsure";
+}
+
+// AI & Systems intro: "What are you interested in?" is a multi-select. Its identifier is
+// whatever Cal.com generated from the label, so match on the key or label instead of a
+// fixed name. Picking the website option means the brief should cover both offers.
+function systemsOffer(responses: Record<string, CalResponse> | undefined): "systems" | "both" {
+  if (!responses) return "systems";
+  const interest = Object.entries(responses).find(
+    ([key, r]) => /interest/i.test(key) || /interested in/i.test(r?.label ?? ""),
+  );
+  const text = valueText(interest?.[1]?.value).toLowerCase();
+  return text.includes("website") ? "both" : "systems";
 }
 
 // "What kind of organization?" (identifier org_type) if the form has it; otherwise a
@@ -154,7 +167,12 @@ export async function POST(req: Request) {
     (route.offer === "systems" ? valueText(responses?.title?.value) : "") ||
     undefined;
   const icp = route.icp === "from-answers" ? readIcp(responses) : route.icp;
-  const offer = route.offer === "from-answers" ? readOffer(responses) : route.offer;
+  const offer =
+    route.offer === "from-answers"
+      ? readOffer(responses)
+      : route.offer === "systems"
+        ? systemsOffer(responses)
+        : route.offer;
   const answers = flattenAnswers(responses);
 
   try {
