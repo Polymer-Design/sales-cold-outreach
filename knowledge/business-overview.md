@@ -154,7 +154,7 @@ with the same team.
   site-down issues are never charged extra. Max one rushed project at a time, never at
   another client's expense; the client must turn feedback around in 1 business day; if
   Polymer causes the slip, the rush fee is refunded.
-- AI-led Partner and Partner Plus plans have a 6-month minimum.
+- Foundations add-ons (Voice Kit $750, Prompt Library $750) are internal line items. Clients see one Foundations price that includes whatever they asked for.
 - Market reference: freelancers $500-2k per site; small to mid agencies $5-10k for a
   one-pager and $15-40k for 5-8 pages over 8-12 weeks; bigger shops $50k+
 - Slot counts (Sprint 1 every 2 weeks, Core 1 every 4 weeks to start; Custom on its own
@@ -179,16 +179,41 @@ says the offer is part of outreach - outreach stays build-first for now.
 What it is: Polymer finds where a team's work breaks and builds the fix - automations,
 dashboards, knowledge bases, internal tools - using AI where it actually helps. Sold on
 outcomes, never on "AI" itself. Async-first: three live calls in Foundations, everything
-else on the client's schedule; on-site work is quoted with travel. No discounts - everyone
-pays the same fixed prices.
+else on the client's schedule; on-site work is quoted with travel. The only discounts are
+for commitment, and they're shown openly: Implementation, and the website bundle below.
+Never negotiated.
 
-**Foundations** - $4,000, 3 weeks, fixed price, 100% upfront. Required before any first AI
-or systems work, for new leads and existing website clients alike, however small the
-request. Includes: a 45-minute kickoff, a team context form (or short recorded video
-answers) instead of interviews, a one-week time log, AI use guidelines, team AI workspace
-setup, a voice kit, a prompt library, one 60-minute training for leaders and team, and the
-**Opportunity Map**: every fix ranked, with today's number, a target, its yearly dollar
-value and a fixed price, presented on a live call.
+How people start (same as web): a free intro call, then one proposal at one flat price.
+
+| | Foundations | Implementation | Custom |
+|---|---|---|---|
+| Price | From $2,500 | $10,000 | From $15,000 |
+| What | Setup, AI use policy, training, Opportunity Map | Foundations + 3 Builds picked from the map | Bigger systems, scoped on a call |
+| Timeline | 3 weeks | About 8 weeks (map in week 3, Builds overlap after) | Quoted |
+| Payment | 100% on signing | 50% on signing / 50% when the map is delivered | Own contract |
+
+**Foundations** - from $2,500, 3 weeks, fixed price, 100% upfront. Required before any first
+AI or systems work, for new leads and existing website clients alike (existing plan clients
+can get small automations inside plan hours without it). Core includes: a 45-minute kickoff,
+a team context form (or short recorded video answers) instead of interviews, a one-week
+time log, an AI use policy, team AI workspace setup, one 60-minute training for leaders and
+team, and the **Opportunity Map**: every fix ranked, with today's number, a target, its
+yearly dollar value and a fixed price, presented on a live call. Optional add-ons, quoted
+inside the one Foundations price: Voice Kit ($750) and Prompt Library ($750). Everything
+included = $4,000.
+
+**Implementation** - $10,000 flat: Foundations plus 3 Builds chosen from the map. A Large
+Build counts as two (so 3 Standard, or 1 Large + 1 Standard). The price doesn't change after
+the map. Recommend it only when the lead is ready to build and already names obvious
+workflows, dashboards or automations they want; if the map ends up supporting fewer Builds,
+there's no adjustment. Saves $1,500 against buying the pieces separately.
+
+**Bundle** - a website (Sprint, Core or Custom) plus any AI & Systems package saves 10%.
+Two proposals, each with a "Bundle saving (10%)" line. Doesn't apply to monthly plans.
+
+**Monthly plans** - one plan covers website and systems work. On Partner and Partner Plus,
+core Foundations runs inside the first month's hours. Care and Grow clients buy Foundations
+separately.
 
 **After Foundations**, the client picks: fixed-price Builds, a monthly plan to work through
 the map, or both.

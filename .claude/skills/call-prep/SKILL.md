@@ -39,12 +39,15 @@ Polymer's AI & Systems offer is a different kind of work from a website build, s
 briefing changes shape. Pricing and rules live in `knowledge/business-overview.md` under
 "AI & Systems" - read that section; never quote anything that isn't there.
 
-The short version: **everyone starts with Foundations** ($4,000, 3 weeks, fixed price - an
-audit of where their team's hours go, AI guidelines, workspace setup, voice kit, prompt
-library, one training, and a priced Opportunity Map). That's true for brand-new leads and
-for existing Polymer website clients alike, however small the request sounds - nobody gets
-a Build quoted before Foundations. So the call's job is to find out where they're stuck and
-whether Foundations is the right next step, not to scope a build.
+The short version: **everyone starts with Foundations** (from $2,500, 3 weeks, fixed price -
+an audit of where their team's hours go, an AI use policy, workspace setup, one training,
+and a priced Opportunity Map; Voice Kit and Prompt Library are $750 add-ons folded into the
+one price). That's true for brand-new leads and for existing Polymer website clients alike.
+A lead who's ready to build and already names obvious workflows, dashboards or automations
+they want can go straight to **Implementation** ($10,000: Foundations plus 3 Builds picked
+from the map, a Large Build counts as two). Nobody gets an individual Build quoted before
+Foundations. So the call's job is to find out where they're stuck and which of those two
+fits, not to scope a build.
 
 What changes, step by step:
 - **Step 2 (research):** same, plus what the answers and their site say about how the team
@@ -56,7 +59,8 @@ What changes, step by step:
   site is on a hosted builder (WordPress, Squarespace, Wix, a church platform), note "a
   website conversation could come later" - don't lead with it. Skip `sitemap_scope.py`
   unless `offer` is `both`.
-- **Step 4 (recommendation):** recommend **Foundations**, then sketch what their map would
+- **Step 4 (recommendation):** recommend **Foundations**, or **Implementation** if the
+  booking answers already name specific things they want built, then sketch what their map would
   probably contain - 2 to 4 likely items, each tagged with one of the four categories and
   a likely size, so Ethan can talk concretely:
   - **Find** - answers and knowledge in one shared place (knowledge base, client brain)
@@ -74,9 +78,11 @@ What changes, step by step:
   3. 8-13 min - How they work today: team and roles, tools, how they use AI now, any
      data they're careful with (member, donor, client, health, financial).
   4. 13-17 min - What good looks like in six months, who decides, timing.
-  5. 17-20 min - Ethan plays back the 2-3 problems he heard, names Foundations ($4,000,
-     3 weeks, fixed) as the next step, and explains that it ends with a priced map so
-     nothing gets built on a guess. Next step: the Foundations proposal.
+  5. 17-20 min - Ethan plays back the 2-3 problems he heard and names the fit:
+     Foundations (from $2,500, 3 weeks) if they want to get set up and see the map first,
+     or Implementation ($10,000, about 8 weeks) if they're ready to build. Either way it
+     starts with a priced map, so nothing gets built on a guess. If the website came up,
+     mention that doing both saves 10%. Next step: one proposal at one flat price.
   Standard questions (then add 3-5 marked "(from research)" built on their answers):
   - *Where it hurts:* What takes your team the most time every week that feels like it
     shouldn't? What do people keep asking the same person about? Where do things fall
@@ -88,6 +94,11 @@ What changes, step by step:
   - *Data:* What information do you have to be careful with?
   - *Success and decision:* If we fixed one thing in the next three months, what would it
     be? Who else needs to be part of the decision?
+  - *Already know what you want built?* Is there a workflow, dashboard or automation you
+    already know you want? (A clear yes points to Implementation.)
+  - *Website (the other side - ask near the end, keep it to one or two):* How's your website
+    holding up? Is it easy for your team to update? Anything you'd change about it in the
+    next year? (A real problem here means mentioning the 10% bundle, not pitching a site.)
   Keep the tone of "get unstuck" and "responsibly": name the problem, answer it with an
   outcome. Never promise a number of hours saved - those get measured in Foundations.
 - **Briefing:** same layout, but "Recommended package" becomes "Recommended next step:
@@ -217,7 +228,8 @@ lead, not a script.
    reason. **If it fits clearly inside one tier, he names the price on the call** (e.g.
    "that's our Core build, $6,500, live in 4 weeks"). If it sits between tiers or is Custom,
    he names the tier and the starting price ("Custom, from $12,000") and offers a scoping call instead of a
-   number. Next step: a proposal, or the scoping call. (Confirmed by Ethan 2026-11-09.)
+   number. If the AI and systems questions turned up interest, he adds that doing both saves
+   10%. Next step: a proposal, or the scoping call. (Confirmed by Ethan 2026-11-09.)
 
 **Questions**, grouped by what each one decides. Use the standard set below, then make 3-5
 of them specific to this lead using Steps 1-3 (their platform, page/CMS estimate, PageSpeed,
@@ -259,6 +271,12 @@ specific ones so Ethan can see what the research added.
 - *After launch*:
   - Who keeps it updated once it's live? Would ongoing help from the same team be useful?
     (Sets up a monthly plan later - don't lead with it.)
+- *AI and systems (the other side - ask near the end, keep it to one or two)*:
+  - Does your team have any rules yet for using AI, or is everyone on their own accounts?
+  - What eats the most time every week that feels like it shouldn't?
+  - Anything you wish ran on its own - intake, follow-ups, reporting?
+  (Interest here means mentioning Foundations and that doing both saves 10%, not pitching
+  it. Note what they said in the briefing's "Suggested angle".)
 
 **Tier map for the wrap-up** - how answers point to a tier (prices from
 `knowledge/business-overview.md`, never a quote): one page or a single campaign →
