@@ -187,9 +187,9 @@ How people start (same as web): a free intro call, then one proposal at one flat
 
 | | Foundations | Implementation | Custom |
 |---|---|---|---|
-| Price | From $2,500 | $10,000 | From $15,000 |
-| What | Setup, AI use policy, training, Opportunity Map | Foundations + 3 Builds picked from the map | Bigger systems, scoped on a call |
-| Timeline | 3 weeks | About 8 weeks (map in week 3, Builds overlap after) | Quoted |
+| Price | From $2,500 | $7,500 | From $15,000 |
+| What | Setup, AI use policy, training, Opportunity Map | Foundations + 2 Standard Builds or 1 Large Build, picked from the map | Bigger systems, scoped on a call |
+| Timeline | 3 weeks | About 7 weeks (map in week 3) | Quoted |
 | Payment | 100% on signing | 50% on signing / 50% when the map is delivered | Own contract |
 
 **Foundations** - from $2,500, 3 weeks, fixed price, 100% upfront. Required before any first
@@ -202,11 +202,10 @@ yearly dollar value and a fixed price, presented on a live call. Optional add-on
 inside the one Foundations price: Voice Kit ($750) and Prompt Library ($750). Everything
 included = $4,000.
 
-**Implementation** - $10,000 flat: Foundations plus 3 Builds chosen from the map. A Large
-Build counts as two (so 3 Standard, or 1 Large + 1 Standard). The price doesn't change after
-the map. Recommend it only when the lead is ready to build and already names obvious
+**Implementation** - $7,500 flat: Foundations plus 2 Standard Builds or 1 Large Build,
+chosen from the map. The price doesn't change after the map. Recommend it only when the lead is ready to build and already names obvious
 workflows, dashboards or automations they want; if the map ends up supporting fewer Builds,
-there's no adjustment. Saves $1,500 against buying the pieces separately.
+there's no adjustment. Saves $1,000 against buying the pieces separately ($8,500).
 
 **Bundle** - a website (Sprint, Core or Custom) plus any AI & Systems package saves 10%.
 Two proposals, each with a "Bundle saving (10%)" line. Doesn't apply to monthly plans.

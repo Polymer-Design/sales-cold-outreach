@@ -44,8 +44,8 @@ an audit of where their team's hours go, an AI use policy, workspace setup, one 
 and a priced Opportunity Map; Voice Kit and Prompt Library are $750 add-ons folded into the
 one price). That's true for brand-new leads and for existing Polymer website clients alike.
 A lead who's ready to build and already names obvious workflows, dashboards or automations
-they want can go straight to **Implementation** ($10,000: Foundations plus 3 Builds picked
-from the map, a Large Build counts as two). Nobody gets an individual Build quoted before
+they want can go straight to **Implementation** ($7,500: Foundations plus 2 Standard Builds or 1
+Large Build, picked from the map). Nobody gets an individual Build quoted before
 Foundations. So the call's job is to find out where they're stuck and which of those two
 fits, not to scope a build.
 
@@ -80,7 +80,7 @@ What changes, step by step:
   4. 13-17 min - What good looks like in six months, who decides, timing.
   5. 17-20 min - Ethan plays back the 2-3 problems he heard and names the fit:
      Foundations (from $2,500, 3 weeks) if they want to get set up and see the map first,
-     or Implementation ($10,000, about 8 weeks) if they're ready to build. Either way it
+     or Implementation ($7,500, about 7 weeks) if they're ready to build. Either way it
      starts with a priced map, so nothing gets built on a guess. If the website came up,
      mention that doing both saves 10%. Next step: one proposal at one flat price.
   Standard questions (then add 3-5 marked "(from research)" built on their answers):
