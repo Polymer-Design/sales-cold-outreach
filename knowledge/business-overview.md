@@ -234,7 +234,7 @@ Implementation clients skip that proposal (their Builds are included) unless the
   history over time, different access for different roles. Over about 30 hours is Custom,
   or split into smaller Builds.
 - Sizes and prices are set on the map before work starts. A Build ends at client sign-off;
-  no separate support period. Later fixes go through a monthly plan or 5-hour blocks.
+  no separate support period. Later fixes go through a monthly plan or a new Build (5-hour blocks exist but are never pitched).
 - Partner plans include one Tune-up a year. Returning within 18 months of their last
   Foundations or Tune-up starts with a Tune-up; after that, Foundations again.
 - Four outcome categories to describe likely work: **Find** (answers in one place), **See**
