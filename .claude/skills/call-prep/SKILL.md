@@ -44,8 +44,8 @@ an audit of where their team's hours go, an AI use policy, workspace setup, one 
 and a priced Opportunity Map; Voice Kit and Prompt Library are $750 add-ons folded into the
 one price). That's true for brand-new leads and for existing Polymer website clients alike.
 A lead who's ready to build and already names obvious workflows, dashboards or automations
-they want can go straight to **Implementation** ($7,500: Foundations plus 2 Standard Builds or 1
-Large Build, picked from the map). Nobody gets an individual Build quoted before
+they want can go straight to **Implementation** ($7,500: Foundations with a Voice Kit, plus 2
+Standard Builds or 1 Large Build, picked from the map; Prompt Library is +$750). Nobody gets an individual Build quoted before
 Foundations. So the call's job is to find out where they're stuck and which of those two
 fits, not to scope a build.
 
