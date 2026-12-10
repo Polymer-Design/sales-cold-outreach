@@ -209,7 +209,10 @@ workflows, dashboards or automations they want; if the map ends up supporting fe
 there's no adjustment. Saves $1,750 against buying the pieces separately ($9,250).
 
 **Bundle** - a website (Sprint, Core or Custom) plus any AI & Systems package saves 10%.
-Two proposals, each with a "Bundle saving (10%)" line. Doesn't apply to monthly plans.
+One proposal with both packages and one "Bundle saving (10%)" line, so the client gets one
+contract and one invoice: 50% on signing, 50% at website launch (Custom bundles use their own
+schedule). Internally it runs as two projects (website and AI & Systems), and the client gets
+one welcome email for each. Doesn't apply to monthly plans.
 
 **Monthly plans** - one plan covers website and systems work. On Partner and Partner Plus,
 core Foundations runs inside the first month's hours. Care and Grow clients buy Foundations
