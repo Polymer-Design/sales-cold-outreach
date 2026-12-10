@@ -42,6 +42,9 @@ push_blocked_note: >
   Roberts resolves. 6th consecutive check (11-27, 12-01, 12-02, 12-03, 12-04, now 12-07)
   with Cyndi unusable. Escalated to Ethan directly via notify.py rather than continuing to
   re-check; still not pushed.
+  2026-12-10: no response from Ethan yet on the 12-07 escalation. Confirmed incidentally
+  (people-search on montrosechurch.org, same result, only Dave Roberts resolves) - not
+  re-litigating, still awaiting his call per above. Still not pushed.
 ---
 
 ## research

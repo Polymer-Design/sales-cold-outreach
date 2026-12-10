@@ -7,8 +7,14 @@ apollo_contact_id: 6965810aa56b740001dc05d4
 score_total: 72
 tier: warm
 research_arm: light
-status: ready
+status: pushed
 drafted_at: 2026-12-09
+pushed_at: 2026-12-10
+pushed_via_mailbox: ehoover@growwithpolymer.com
+push_note: >
+  2026-12-10: email resolves to pavan@ritivel.com rather than the researched tensortest.com
+  domain. Verified via WebFetch that ritivel.com 308-redirects permanently to tensortest.com
+  - same company (rebrand), not a cross-org data mismatch. Pushed.
 ---
 
 ## research

@@ -22,6 +22,10 @@ push_blocked_note: >
   2026-12-09: re-checked - add-to-sequence on the same contact_id still returns
   skipped_contact_ids: {"contacts_with_job_change"}, unchanged from 2026-12-08. 2nd
   consecutive identical result. Still not pushed - needs Ethan's call per above.
+  2026-12-10: re-checked - same skipped_contact_ids: {"contacts_with_job_change"} result,
+  3rd consecutive identical check. Nothing left for an automated re-check to resolve here -
+  escalated to Ethan directly via notify.py rather than continuing to re-check each run;
+  still not pushed.
 ---
 
 ## research
