@@ -47,7 +47,7 @@ body: |
   Ethan
 
 ## email_2
-subject: contact us -> "#"
+subject: contact us leads nowhere
 body: |
   Hey Richard,
 
