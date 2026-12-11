@@ -91,8 +91,10 @@ platform) needs a new build first - never pitch a monthly plan as a replacement 
 | First response | 3 business days | 2 business days | 1 business day |
 | Scope | Fixes, small edits, content updates | Care + new pages, landing pages, CMS work, small automations | Grow + design collateral, decks, brand work |
 
-- **Partner Plus** ($5,000/mo) is a "talk to us" option for bigger needs, not a standard plan
-  card. Fine to mention when a lead clearly needs more than Partner.
+- **Partner Plus** ($5,000/mo) is Partner with twice the capacity. It's being added to the
+  website as a standard option (Dec 2026); fine to mention when a lead clearly needs more
+  than Partner.
+- One plan covers both website work and AI & Systems work (Dec 2026) - the hours are shared.
 - Plans are sold on what's included - uptime monitoring, a monthly site report, priority
   slot access for future builds, integration fixes - not on hours. Churches: Planning
   Center + YouTube monitoring is included.
@@ -109,7 +111,7 @@ anything published.
 |---|---|
 | Extra page (Sprint or Core) | $750 |
 | Integration (Planning Center, YouTube, CRM, scheduling, etc.) | $1,500 each |
-| Priority start (optional, later) | about +15% |
+| Rush (any build, Foundations, AI & Systems Build or Tune-up) | +50% of the price, about half the timeline, only when there's room |
 
 Example: church Core + Planning Center + YouTube = about $9,500.
 
@@ -121,10 +123,10 @@ Example: church Core + Planning Center + YouTube = about $9,500.
 
 ### One-off services
 
-- Process audit: $1,000, paid upfront. Credited toward an implementation project signed
-  within 30 days.
-- Scoped project (automation, API work, fixes): quoted, $1,500 minimum. Under $3,000 paid
-  upfront; $3,000+ split 50/50.
+- As of Dec 2026, any **first AI, automation or systems work** for a client goes through
+  Foundations (see AI & Systems below), not a process audit or a scoped automation project.
+- Scoped project (API work or fixes on a website we built or support): quoted, $1,500
+  minimum. Under $3,000 paid upfront; $3,000+ split 50/50.
 
 ### Which offer to lead with
 
@@ -152,8 +154,13 @@ with the same team.
 
 ### Other internal items
 
-- Monthly plan hour caps (Care about 3, Grow about 8, Partner 15, Partner Plus 30) and
-  15-minute time tracking
+- Monthly plan hour caps (Care about 3, Grow 6 as of Dec 2026, Partner 15, Partner Plus
+  30) and 15-minute time tracking
+- Rush rules: on monthly plans there's no fee, rushed requests count hours at 1.5x;
+  site-down issues are never charged extra. Max one rushed project at a time, never at
+  another client's expense; the client must turn feedback around in 1 business day; if
+  Polymer causes the slip, the rush fee is refunded.
+- Foundations add-ons (Voice Kit $750, Prompt Library $750) are internal line items. Clients see one Foundations price that includes whatever they asked for.
 - Market reference: freelancers $500-2k per site; small to mid agencies $5-10k for a
   one-pager and $15-40k for 5-8 pages over 8-12 weeks; bigger shops $50k+
 - Slot counts (Sprint 1 every 2 weeks, Core 1 every 4 weeks to start; Custom on its own
@@ -169,6 +176,83 @@ with the same team.
 
 - Whether builds with integrations still require an active Care plan after the 30-day
   launch support window (open item from the source doc, unconfirmed as of 2026-10-11).
+
+## AI & Systems (December 2026, approved by Ethan and Blair)
+
+**Use: call-prep briefs and intro calls.** Not cited in cold outreach emails until Ethan
+says the offer is part of outreach - outreach stays build-first for now.
+
+What it is: Polymer finds where a team's work breaks and builds the fix - automations,
+dashboards, knowledge bases, internal tools - using AI where it actually helps. Sold on
+outcomes, never on "AI" itself. Async-first: three live calls in Foundations, everything
+else on the client's schedule; on-site work is quoted with travel. The only discounts are
+for commitment, and they're shown openly: Implementation, and the website bundle below.
+Never negotiated.
+
+How people start (same as web): a free intro call, then one proposal at one flat price.
+
+| | Foundations | Implementation | Custom |
+|---|---|---|---|
+| Price | From $2,500 | $7,500 | From $15,000 |
+| What | Setup, AI use policy, training, Opportunity Map | Foundations + Voice Kit + 2 Standard Builds or 1 Large Build, picked from the map | Bigger systems, scoped on a call |
+| Timeline | 3 weeks | About 7 weeks (map in week 3) | Quoted |
+| Payment | 100% on signing | 50% on signing / 50% when the map is delivered | Own contract |
+
+**Foundations** - from $2,500, 3 weeks, fixed price, 100% upfront. Required before any first
+AI or systems work, for new leads and existing website clients alike (existing plan clients
+can get small automations inside plan hours without it). Core includes: a 45-minute kickoff,
+a team context form (or short recorded video answers) instead of interviews, a one-week
+time log, an AI use policy, team AI workspace setup, one 60-minute training for leaders and
+team, and the **Opportunity Map**: every fix ranked, with today's number, a target, its
+yearly dollar value and a fixed price, presented on a live call. Optional add-ons, quoted
+inside the one Foundations price: Voice Kit ($750) and Prompt Library ($750). Everything
+included = $4,000.
+
+**Implementation** - $7,500 flat: Foundations with a Voice Kit included, plus 2 Standard
+Builds or 1 Large Build, chosen from the map. Prompt Library is the one optional add-on
+($750, so $8,250). The price doesn't change after the map. Recommend it only when the lead is ready to build and already names obvious
+workflows, dashboards or automations they want; if the map ends up supporting fewer Builds,
+there's no adjustment. Saves $1,750 against buying the pieces separately ($9,250).
+
+**Bundle** - a website (Sprint, Core or Custom) plus any AI & Systems package saves 10%.
+One proposal with both packages and one "Bundle saving (10%)" line, so the client gets one
+contract and one invoice: 50% on signing, 50% at website launch (Custom bundles use their own
+schedule). Internally it runs as two projects (website and AI & Systems), and the client gets
+one welcome email for each. Doesn't apply to monthly plans.
+
+**Monthly plans** - one plan covers website and systems work. On Partner and Partner Plus,
+core Foundations runs inside the first month's hours. Care and Grow clients buy Foundations
+separately.
+
+**After Foundations**, the client picks: fixed-price Builds, a monthly plan to work through
+the map, or both. The map presentation is the review call; the "Your map: next steps"
+proposal that follows lists the Builds they picked by name, preselected, at one total.
+Implementation clients skip that proposal (their Builds are included) unless they want more.
+
+| Build | Price | Timeline | Payment |
+|---|---|---|---|
+| Standard | $3,000 | 2-3 weeks | 100% upfront |
+| Large | $6,000 | 3-5 weeks | 50% at kickoff / 50% at sign-off |
+| Custom | from $15,000 | quoted | own contract |
+| Tune-up (refreshed map, 2-4 new priced items) | $1,500 | 1 week | 100% upfront |
+| Extra training session | $750 | - | 100% upfront |
+
+- **Standard** = all true: one process start to finish, up to 3 connected tools, runs inside
+  tools they already have, doesn't store its own data or history, one type of user.
+- **Large** = any true: 4+ connected tools, a custom screen/app/dashboard, stores data or
+  history over time, different access for different roles. Over about 30 hours is Custom,
+  or split into smaller Builds.
+- Sizes and prices are set on the map before work starts. A Build ends at client sign-off;
+  no separate support period. Later fixes go through a monthly plan or a new Build (5-hour blocks exist but are never pitched).
+- Partner plans include one Tune-up a year. Returning within 18 months of their last
+  Foundations or Tune-up starts with a Tune-up; after that, Foundations again.
+- Four outcome categories to describe likely work: **Find** (answers in one place), **See**
+  (numbers at a glance), **Make** (on-brand content, faster), **Move** (admin that runs
+  itself).
+- Tool-agnostic: ChatGPT, Claude, Copilot, Gemini - whatever fits; the client's guidelines,
+  voice and prompts live in their own files.
+- Proof to mention on calls: Landmark Church's staff hub (one place for staff numbers,
+  answers, on-brand designs and approvals). Don't attach numbers to it in writing.
 
 ## What we sell to each ICP
 
