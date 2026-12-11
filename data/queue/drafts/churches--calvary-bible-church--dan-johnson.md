@@ -43,6 +43,10 @@ push_blocked_note: >
   check (12-02, 12-03, 12-04, now 12-07) - nothing left for an automated re-check to
   resolve. Escalated to Ethan directly via notify.py rather than re-checking again next
   run; still not pushed.
+  2026-12-11: re-checked via people-search on cbcderry.org - identical 3 contacts/domains,
+  Dan Johnson's record last_refreshed_at still 2026-11-03 (no new Apollo data since the
+  12-07 check). Still not pushed. Already escalated 2026-12-07; not re-escalating with no
+  new information. Awaiting Ethan's manual LinkedIn verification per above.
 ---
 
 ## research

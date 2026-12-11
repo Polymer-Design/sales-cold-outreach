@@ -45,6 +45,9 @@ push_blocked_note: >
   2026-12-10: no response from Ethan yet on the 12-07 escalation. Confirmed incidentally
   (people-search on montrosechurch.org, same result, only Dave Roberts resolves) - not
   re-litigating, still awaiting his call per above. Still not pushed.
+  2026-12-11: re-checked via people-search on montrosechurch.org - same result, only Dave
+  Roberts resolves, Cyndi still absent. 7th consecutive check since 11-27 with no change.
+  Still not pushed; no response from Ethan yet, not re-escalating without new information.
 ---
 
 ## research

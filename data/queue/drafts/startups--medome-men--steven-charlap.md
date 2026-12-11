@@ -26,6 +26,10 @@ push_blocked_note: >
   3rd consecutive identical check. Nothing left for an automated re-check to resolve here -
   escalated to Ethan directly via notify.py rather than continuing to re-check each run;
   still not pushed.
+  2026-12-11: re-checked add-to-sequence on contact_id 6b1806885114830018ef548f - still
+  skipped_contact_ids: {"contacts_with_job_change"}, 4th consecutive identical result.
+  Still not pushed; already escalated 2026-12-10, not re-escalating with no new
+  information.
 ---
 
 ## research
