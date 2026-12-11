@@ -46,8 +46,9 @@ subject: a 7-person team, no site owner
 body: |
   Hey Adam,
 
-  Following up: at 7 people, there's rarely someone dedicated to the site while the YC batch
-  keeps everyone heads-down on product.
+  Following up: at 7 people, there's rarely anyone dedicated to the site while the YC batch
+  keeps the whole team heads-down on product. That's usually when a site quietly falls behind
+  what the company's actually become.
 
   Open to a quick call this week?
 
@@ -79,6 +80,7 @@ notes:
   knowledge/case-studies/fispoke.md; track new_build matches this lead's new_build_track
 - No pricing cited
 - scripts/voice_check.py: pass (run below)
-- Word counts: email_1 79, email_2 33, email_3 36 - all within band
+- Word counts: email_1 84, email_2 46, email_3 36 - all within band (email_2 lengthened after
+  an initial draft came in under the 40-word floor)
 - Cohesion: three angles (fundraising-momentum, team-size/no-owner, closer), proof used once,
   research_arm: light correctly reused only score_notes facts
