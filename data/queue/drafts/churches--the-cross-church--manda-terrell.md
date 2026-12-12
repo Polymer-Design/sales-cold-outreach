@@ -7,8 +7,10 @@ apollo_contact_id: 54a86c9c74686938c77f7d00
 score_total: 68
 tier: warm
 research_arm: light
-status: ready
+status: pushed
 drafted_at: 2026-12-12
+pushed_at: 2026-12-12
+pushed_via_mailbox: ehoover@integratedchurchwebsites.com
 ---
 
 ## research
