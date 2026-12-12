@@ -47,6 +47,9 @@ push_blocked_note: >
   Dan Johnson's record last_refreshed_at still 2026-11-03 (no new Apollo data since the
   12-07 check). Still not pushed. Already escalated 2026-12-07; not re-escalating with no
   new information. Awaiting Ethan's manual LinkedIn verification per above.
+  2026-12-12: re-checked via people-search on cbcderry.org - identical 3 contacts/domains,
+  same dan.johnson@calvarybible.org / Kalamazoo MI mismatch. Still not pushed. Already
+  escalated 2026-12-07; not re-escalating with no new information.
 ---
 
 ## research

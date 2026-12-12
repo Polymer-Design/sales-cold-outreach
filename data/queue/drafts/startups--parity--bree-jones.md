@@ -7,8 +7,10 @@ apollo_contact_id: 66ed63d33bd2be0001563196
 score_total: 66
 tier: warm
 research_arm: light
-status: ready
+status: pushed
 drafted_at: 2026-12-11
+pushed_at: 2026-12-12
+pushed_via_mailbox: ethan@growwithpolymer.com
 ---
 
 ## research

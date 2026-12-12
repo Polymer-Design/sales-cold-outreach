@@ -30,6 +30,10 @@ push_blocked_note: >
   skipped_contact_ids: {"contacts_with_job_change"}, 4th consecutive identical result.
   Still not pushed; already escalated 2026-12-10, not re-escalating with no new
   information.
+  2026-12-12: re-checked add-to-sequence on contact_id 6b1806885114830018ef548f - still
+  skipped_contact_ids: {"contacts_with_job_change"}, 5th consecutive identical result.
+  Still not pushed; already escalated 2026-12-10, not re-escalating with no new
+  information.
 ---
 
 ## research
